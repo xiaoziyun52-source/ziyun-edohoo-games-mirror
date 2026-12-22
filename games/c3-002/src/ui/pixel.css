@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Jersey 10';
+  src: url('./fonts/jersey-10.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root { --pixel: 'Jersey 10', monospace; }
+
+/* A single nine-slice frame, drawn at two CSS pixels per sprite pixel.
+   Leave the corners transparent and the extra row of depth below the face. */
+:where(button:not(.track), .chip, .panel, .ribbon, .toast, .hint, .maker-links a) {
+  --px: 2px;
+  border: var(--px) solid transparent;
+  border-bottom-width: calc(2 * var(--px));
+  border-image: url('../gfx/frame.svg') 6 / calc(6 * var(--px));
+  background-clip: padding-box;
+}
+:where(button:not(.track), .maker-links a):active:not(:disabled) { transform: translateY(2px); }
+:where(button, a):focus-visible { outline: 3px solid #4f8fe0; outline-offset: 1px; }
+
+.audio-hint {
+  position: fixed; z-index: 30; top: calc(62px + env(safe-area-inset-top, 0px));
+  inset-inline: 0; margin-inline: auto; width: max-content; min-height: 44px; padding: 4px 14px;
+  background-color: #ffd34d; color: #2a1f3d; font: 20px/1 var(--pixel); cursor: pointer;
+}
+
+/* One 12 by 12 tile per row. Keep the offsets in sync with controls.svg. */
+.icon {
+  display: inline-block; flex: none; vertical-align: middle; width: 1em; height: 1em;
+  font-size: 24px; background: url('../gfx/controls.svg') 0 calc(-1em * var(--tile)) / 100% auto no-repeat;
+}
+.icon.look { --tile: 0; }
+.icon.roads { --tile: 1; }
+.icon.restart { --tile: 2; }
+.icon.homes { background: url('../gfx/house.svg') center / contain no-repeat; }
+.icon.work { --tile: 3; }
+.icon.shops { --tile: 4; }
+.icon.fun { --tile: 5; }
+.icon.bulldoze { --tile: 6; }
+.icon.zoom-in { --tile: 7; }
+.icon.zoom-out { --tile: 8; }
+.icon.star { --tile: 9; }
+.icon.sun { --tile: 10; }
+.icon.moon { --tile: 11; }
+.icon.cloud { --tile: 12; }
+.icon.rain { --tile: 13; }
+.icon.storm { --tile: 14; }
+.icon.music { --tile: 15; }
+.icon.sfx { --tile: 16; }

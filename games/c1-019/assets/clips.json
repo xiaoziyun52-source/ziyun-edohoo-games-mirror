@@ -1,0 +1,89 @@
+[
+  {
+    "name": "Patrol",
+    "label": "Patrol (Walk & Look)",
+    "description": "Six-legged alternating-tripod spider walk while swivelling the head left and right to scan.",
+    "kind": "loop",
+    "duration": 3.6,
+    "fps": 30,
+    "strideSpeed": 1.2302
+  },
+  {
+    "name": "Walk",
+    "label": "Spider Walk",
+    "description": "Crisp six-legged alternating-tripod spider scuttle in place.",
+    "kind": "loop",
+    "duration": 1.8,
+    "fps": 30,
+    "strideSpeed": 1.2698
+  },
+  {
+    "name": "LookAround",
+    "label": "Look Around",
+    "description": "All six feet planted while the body swivels left and right to inspect.",
+    "kind": "loop",
+    "duration": 4.0,
+    "fps": 30,
+    "strideSpeed": 0.0
+  },
+  {
+    "name": "Idle",
+    "label": "Idle",
+    "description": "Feet planted with gentle breathing, subtle head micro-swivel, and lively antenna sway.",
+    "kind": "loop",
+    "duration": 3.0,
+    "fps": 30,
+    "strideSpeed": 0.0
+  },
+  {
+    "name": "JumpSmall",
+    "label": "Small hop",
+    "description": "Quick coiled spider crouch, snappy forward hop, and cushioned spring recovery.",
+    "kind": "jump",
+    "duration": 1.2,
+    "fps": 30,
+    "strideSpeed": 0.0,
+    "jump": {
+      "size": "small",
+      "leapDistance": 2.4,
+      "peakHeight": 0.85,
+      "squatDepth": 0.42,
+      "launchTime": 0.4,
+      "landTime": 0.8667
+    }
+  },
+  {
+    "name": "JumpMedium",
+    "label": "Medium leap",
+    "description": "Deep coiled haunch squat, athletic spider launch arc, and elastic landing bounce.",
+    "kind": "jump",
+    "duration": 1.5,
+    "fps": 30,
+    "strideSpeed": 0.0,
+    "jump": {
+      "size": "medium",
+      "leapDistance": 5.0,
+      "peakHeight": 1.85,
+      "squatDepth": 0.64,
+      "launchTime": 0.5,
+      "landTime": 1.0333
+    }
+  },
+  {
+    "name": "JumpBig",
+    "label": "Big leap",
+    "description": "Full coiled-spring pounce onto the haunches, high soaring spider leap, and damped landing recovery.",
+    "kind": "jump",
+    "duration": 1.9,
+    "fps": 30,
+    "strideSpeed": 0.0,
+    "jump": {
+      "size": "big",
+      "leapDistance": 8.4,
+      "peakHeight": 3.2,
+      "squatDepth": 0.8,
+      "launchTime": 0.6333,
+      "landTime": 1.3667
+    }
+  }
+]

@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koharu Village Blog – Cozy Browser Games and Village Guides</title>
+<link rel="canonical" href="blog.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="favicon.png" sizes="192x192">
+<meta name="description" content="Guides to Koharu Village and ranked lists of free, relaxing games you can play in a browser with no download.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Koharu Village">
+<meta property="og:url" content="blog.html">
+<meta property="og:title" content="Koharu Village Blog – Cozy Browser Games and Village Guides">
+<meta property="og:description" content="Guides to Koharu Village and ranked lists of free, relaxing games you can play in a browser with no download.">
+<meta property="og:image" content="koharu-village-river-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Koharu Village illustration of a traveler watching koi beside a red bridge under cherry blossoms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Koharu Village Blog – Cozy Browser Games and Village Guides">
+<meta name="twitter:description" content="Guides to Koharu Village and ranked lists of free, relaxing games you can play in a browser with no download.">
+<meta name="twitter:image" content="koharu-village-river-v1.png">
+<meta name="twitter:image:alt" content="Koharu Village illustration of a traveler watching koi beside a red bridge under cherry blossoms.">
+<style>*{box-sizing:border-box}
+body{margin:0;background:#f5faf9;color:#304d59;font:17px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body:before{content:"";position:absolute;inset:0 0 auto;height:clamp(405px,33vw,560px);background:url(valley.svg) center top/100% 100% no-repeat;z-index:-1}
+nav{display:flex;align-items:center;max-width:1152px;margin:auto;padding:24px;gap:26px;font-size:15px}
+nav a,.card{text-decoration:none;color:#163951}
+nav a:first-child{display:flex;align-items:center;gap:9px;margin-right:auto;font:bold 21px Georgia}
+nav img{width:44px;height:44px;border-radius:50%}
+a{color:#076592;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+.play,button{display:inline-block;background:#164964;color:white;border:none;border-radius:40px;padding:11px 22px;text-decoration:none;font:600 15px/1.45 system-ui;cursor:pointer}
+.play:hover,button:hover{background:#10668c;text-decoration:none}
+:focus-visible{outline:3px solid #ac393c;outline-offset:4px}
+main{max-width:784px;padding:clamp(24px,5vw,68px);margin:32px auto 80px;background:#fffefa;border-radius:28px;box-shadow:0 10px 48px #244d6212}
+h1,h2,h3,strong{color:#173b50}
+h1,h2{font-family:Georgia,serif;line-height:1.13;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(34px,4vw,51px);margin:0 0 16px}
+h2{font-size:29px;margin:1.55em 0 .5em}
+h3{font-size:19px;margin-bottom:0}
+small{color:#536975;font-size:14px}
+main img{display:block;width:100%;height:auto;border-radius:16px;margin:24px auto}
+li{margin:10px 0}
+ul,ol{padding-left:22px}
+table{display:block;overflow:auto;border-collapse:collapse;font-size:15px}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #dce9eb}
+th{background:#e3f4fa;white-space:nowrap}
+tr:nth-child(odd) td{background:#f5faf9}
+.library{max-width:1152px;padding:0 24px;background:none;box-shadow:none;margin-top:0}
+header{text-align:center;height:calc(clamp(405px,33vw,560px) - 125px);padding-top:clamp(20px,3vw,58px)}
+header h1{font-size:clamp(44px,5.6vw,86px);margin-bottom:10px}
+header p{margin:auto;max-width:410px;color:#14364b;text-shadow:0 0 6px white,0 0 12px white;line-height:1.5;text-wrap:balance}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border:6px solid white;background:white;border-radius:23px;box-shadow:0 6px 24px #25567413;overflow:hidden;position:relative}
+.card img{margin:0;aspect-ratio:1.85;object-fit:cover}
+.card div{padding:18px 16px 22px}
+.card h2{font-size:25px;margin:7px 0 0;line-height:1.19}
+.card small{color:#176886;font-weight:600}
+.card:hover{text-decoration:none;box-shadow:0 8px 28px #20597730}
+.card:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+[data-count]{background:#fffefaed;padding:7px 15px;border-radius:30px;color:#214b60;font-size:14px;font-weight:600}
+[data-count]:before,.stamped:after{content:"✿ ";color:#ac4257}
+.card.stamped:after{position:absolute;top:12px;right:12px;border-radius:50%;background:#fffefa;font-size:26px;width:44px;text-align:center}
+.passport{margin-top:36px;padding:22px;background:#e6f5fb;border-radius:20px}
+.passport p{margin:0 0 12px}
+button:disabled{background:#f9dce2;color:#853349;cursor:default}
+@media(max-width:980px){.shelf{grid-template-columns:repeat(2,1fr)}nav{gap:14px}main{margin-inline:auto;width:95%}.library{width:100%}}
+@media(max-width:760px){
+nav{flex-wrap:wrap;gap:12px;padding:16px;font-size:14px;justify-content:center}
+nav a:first-child{font-size:18px}nav img{width:36px;height:36px}
+nav .play{order:1;padding:9px 16px}nav a:not(:first-child,.play),[data-count]{order:2}
+nav:after{content:"";width:100%;order:1}
+body:before{background-size:135% 100%;background-position:56% top}
+header{padding-top:12px;height:246px}header p{font-size:15px;max-width:265px}
+.library{padding:0 16px}.shelf{gap:18px}main{margin-top:14px}.library{margin-top:0}
+}
+@media(max-width:600px){.shelf{grid-template-columns:1fr}header h1{font-size:clamp(32px,9vw,48px)}body:before{background-size:118% 100%}header p{max-width:215px;font-size:14px}nav{column-gap:10px}nav a:first-child{font-size:16px}[data-count]{font-size:12px;padding:5px 8px}}
+
+.ranking{list-style:none;padding:0}
+.ranking h2 a{color:inherit;text-decoration-thickness:1px;text-decoration-color:#89baca;text-underline-offset:5px}
+</style></head><body><nav><a href="/"><img src="traveler.webp" width="44" height="44" alt="">Koharu Village</a>
+<a href="blog.html">Blog</a><a href="guide.html">How to play</a><a href="about.html">About</a>
+<span hidden aria-live="polite" data-count="games-to-play-when-bored relaxing-browser-games calm-games-for-when-you-feel-low cozy-browser-games koharu-village-fish-guide browser-games-like-animal-crossing koharu-village-journal-guide"></span>
+<a class="play" href="/">Play now</a></nav><main class="library">
+<header><h1>Village Journal</h1>
+<p>Field guides from Koharu Village and cozy browser games for slow afternoons.</p></header>
+<div class="shelf"><a class="card" data-story="koharu-village-fish-guide" href="blog/koharu-village-fish-guide.html">
+<img src="fishing.webp" alt="A fishing float beside the red bridge as the traveler waits for a bite." width="1270" height="760">
+<div><small>Village guide · 3 min read</small>
+<h2>All 12 fish in Koharu Village and when they bite</h2></div></a><a class="card" data-story="koharu-village-journal-guide" href="blog/koharu-village-journal-guide.html">
+<img src="shrine.webp" alt="A traveler approaching the shrine under the red gate." width="1270" height="760">
+<div><small>Village guide · 2 min read</small>
+<h2>All 7 journal moments in Koharu Village</h2></div></a><a class="card" data-story="games-to-play-when-bored" href="blog/games-to-play-when-bored.html">
+<img src="bridge.webp" alt="A traveler on the red bridge in Koharu Village, facing the shrine." width="1270" height="760">
+<div><small>Game picks · 3 min read</small>
+<h2>Games to play when you're bored (free, no download)</h2></div></a><a class="card" data-story="relaxing-browser-games" href="blog/relaxing-browser-games.html">
+<img src="fishing.webp" alt="A fishing float beside the red bridge in Koharu Village." width="1270" height="760">
+<div><small>Game picks · 3 min read</small>
+<h2>Relaxing browser games you can open right now</h2></div></a><a class="card" data-story="calm-games-for-when-you-feel-low" href="blog/calm-games-for-when-you-feel-low.html">
+<img src="shrine.webp" alt="A traveler approaching the shrine under the red gate in Koharu Village." width="1270" height="760">
+<div><small>Game picks · 3 min read</small>
+<h2>Calm games for when you feel low or stressed</h2></div></a><a class="card" data-story="cozy-browser-games" href="blog/cozy-browser-games.html">
+<img src="bridge.webp" alt="The red bridge and shrine gate in Koharu Village under cherry blossoms." width="1270" height="760">
+<div><small>Game picks · 3 min read</small>
+<h2>6 best free cozy browser games, ranked</h2></div></a><a class="card" data-story="browser-games-like-animal-crossing" href="blog/browser-games-like-animal-crossing.html">
+<img src="shrine.webp" alt="A traveler walking under the red gate toward the shrine in Koharu Village." width="1270" height="760">
+<div><small>Game picks · 2 min read</small>
+<h2>Games like Animal Crossing that run in a browser</h2></div></a></div>
+</main><script>const stories = [...document.querySelectorAll('[data-story]')];
+const collect = document.querySelector('[data-collect]');
+const count = document.querySelector('[data-count]');
+const key = slug => 'koharu.blog.' + slug;
+function refresh() {
+  try {
+    const slugs = count.dataset.count.split(" ");
+    const stamped = slugs.filter(slug => localStorage.getItem(key(slug)));
+    for (const link of stories) link.classList.toggle('stamped', stamped.includes(link.dataset.story));
+    count.textContent = stamped.length === slugs.length ? 'All stamps collected!' : stamped.length + ' / ' + slugs.length + ' stamps';
+    count.hidden = false;
+    if (collect) {
+      collect.parentElement.hidden = false;
+      collect.disabled = !!localStorage.getItem(key(collect.dataset.collect));
+      collect.textContent = collect.disabled ? '✓ Story stamped' : 'Collect this stamp';
+    }
+  } catch {
+    count.hidden = true;
+    if (collect) collect.parentElement.hidden = true;
+  }
+}
+if (collect) collect.onclick = () => {
+  try {
+    localStorage.setItem(key(collect.dataset.collect), '1');
+    refresh();
+  } catch {
+    collect.textContent = 'Storage unavailable';
+    collect.disabled = true;
+  }
+};
+window.addEventListener('pageshow', refresh);
+window.addEventListener('storage', refresh);
+refresh();
+</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "56c9f621d45b4956b9dc15c8485bb4b5"}'></script><!-- Cloudflare Pages Analytics --></body></html>

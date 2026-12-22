@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 84">
+  <defs>
+    <path id="s" d="M52 24C50 12 12 12 11 33C10 49 36 47 35 53C34 59 21 54 16 52C9 49 4 62 11 67C23 76 54 75 55 52C56 34 30 37 31 31C32 27 41 31 45 32C50 34 53 28 52 24Z"/>
+    <path id="e" d="M61 17Q61 12 67 12H99Q104 12 104 17V24Q104 28 99 28H81V34H96Q100 34 100 38V44Q100 48 96 48H81V54H100Q105 54 105 59V65Q105 70 100 70H67Q61 70 61 64Z"/>
+    <path id="t" d="M111 18Q111 13 116 13H157Q162 13 162 18V26Q162 31 157 31H147V65Q147 71 141 71H132Q126 71 126 65V31H116Q111 31 111 26Z"/>
+    <g id="letters" stroke="#21264b" stroke-width="7" stroke-linejoin="round" paint-order="stroke">
+      <use href="#s" transform="rotate(-10 32 43)" fill="#ff606d"/>
+      <use href="#e" transform="rotate(-2 83 42)" fill="#ffda46"/>
+      <use href="#t" transform="rotate(8 137 42)" fill="#a272ff"/>
+    </g>
+  </defs>
+  <use href="#letters" transform="translate(0 5)"/>
+  <use href="#letters"/>
+  <g fill="none" stroke="white" stroke-opacity=".76" stroke-width="3.8" stroke-linecap="round">
+    <path d="M14 34Q16 25 28 22M65 24V18L76 17.5M119 20L131 21.7"/>
+  </g>
+  <path d="M163 44Q165 55 174 57Q165 59 163 70Q161 59 152 57Q161 55 163 44Z" fill="#ffda46" stroke="#21264b" stroke-width="2.8" stroke-linejoin="round"/>
+</svg>

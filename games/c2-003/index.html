@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head><base href="./r/284ee5df6df7da5e375a/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#11110f">
+  <meta name="color-scheme" content="dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Afterlight">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../icons/afterlight-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../icons/afterlight-192.png">
+  <title>Afterlight · Piscine des Ormes</title>
+  <meta name="description" content="Wake up in a forgotten French swimming pool. Trace a familiar place through the photographs you take and the notes that appear beneath them.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Afterlight · Piscine des Ormes">
+  <meta property="og:description" content="Wake up in a forgotten French swimming pool. Trace a familiar place through the photographs you take and the notes that appear beneath them.">
+  <meta property="og:image" content="https://afterlight-piscine-des-ormes.openai.chatgpt.site/iris/afterlight.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="A stained-glass lantern casts coloured light over the marble columns and water of the Bassin des Iris.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23181512' rx='13'/%3E%3Ccircle cx='32' cy='32' r='19' fill='%23ffcb79'/%3E%3Cpath d='M5 34H58M32 6V58' stroke='%23181512' stroke-width='4'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-D0yAR6NI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/geometry-CZJYVQ7R.js">
+  <link rel="modulepreload" crossorigin href="./assets/engine-DFsdP8Y5.js">
+  <link rel="modulepreload" crossorigin href="./assets/site-shared-DwFQKxTe.js">
+  <link rel="modulepreload" crossorigin href="./assets/textiles-C-hr_vtY.js">
+  <link rel="modulepreload" crossorigin href="./assets/pool-ZTXhR53_.js">
+  <link rel="modulepreload" crossorigin href="./assets/teaching-Cpmkl0eW.js">
+  <link rel="modulepreload" crossorigin href="./assets/acoustics-CyDpeWb4.js">
+  <link rel="modulepreload" crossorigin href="./assets/cloth-streams-fkESUnsf.js">
+  <link rel="modulepreload" crossorigin href="./assets/span-transfer-BzAndOBH.js">
+  <link rel="modulepreload" crossorigin href="./assets/iris-DgaEgb03.js">
+  <link rel="modulepreload" crossorigin href="./assets/load-B2_HSQfE.js">
+  <link rel="modulepreload" crossorigin href="./assets/batch-FMbbXnBS.js">
+  <link rel="modulepreload" crossorigin href="./assets/lobby-kit-B05dLGNK.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Bu_tOMwn.css">
+  <meta name="afterlight-surfaces" content="./surfaces.json?v=a5c7e572a0ea6865825b">
+</head>
+<body>
+  <main id="viewer">
+    <canvas id="world" aria-label="Walk through the halls of Piscine des Ormes" tabindex="0"></canvas>
+    <div id="loader" role="status">
+      <div class="roll"><svg aria-hidden="true"><use href="#ormes"/></svg>Afterlight</div>
+      <div class="track"><div id="progress"></div></div>
+      <p class="meta" id="loading">Opening the pool hall</p>
+      <button id="reopen" class="enter" hidden>Reload</button>
+      <button id="retry-low" class="enter" hidden>Try Performance mode</button>
+    </div>
+    <svg id="symbols" aria-hidden="true" width="0" height="0">
+      <symbol id="ormes" viewBox="0 0 62 50">
+        <path d="M12 29a19 19 0 1 1 38 0m-34 0a15 15 0 1 1 30 0M3 30h56M31 10v12M20.5 14.5l6.3 7.7m14.7-7.7-6.3 7.7M16.4 22l8.4 2.8m20.8-2.8-8.4 2.8M5 36q6.5-4 13 0t13 0 13 0 13 0M10 42q4-3 10 0t11 0 11 0 10 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M23 29a8 8 0 1 1 16 0z" fill="currentColor"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 32 18">
+        <path d="M1 9h29m-8-7 8 7-8 7" fill="none" stroke="currentColor" stroke-width="1.5" />
+      </symbol>
+    </svg>
+    <section id="intro" class="screen" hidden aria-labelledby="title">
+      <div class="imprint" lang="fr">
+        <svg aria-hidden="true"><use href="#ormes"/></svg>
+        <span class="municipal">Piscine <span>des Ormes</span></span>
+      </div>
+      <div class="titles">
+        <h1 id="title">Afterlight</h1>
+        <div class="subtitle" lang="fr">Après la fermeture
+          <svg aria-hidden="true" viewBox="0 0 196 14">
+            <path fill="currentColor" d="M1 10Q58 2 145 2t29 2Q91 3 2 12zM73 9q35-5 94-3Q118 6.5 77 10z"/>
+          </svg>
+        </div>
+        <nav class="choices" aria-label="Main menu">
+          <button id="travel-start" hidden><span>Explore</span><small id="destination" lang="fr"></small></button>
+          <button id="continue" hidden>
+            <span>Continue</span>
+            <small id="last-save"><span lang="fr" id="save-place"></span> <span id="save-date"></span></small>
+            <span id="last-print" aria-hidden="true" hidden>
+              <img alt="" draggable="false">
+              <span lang="fr" id="print-caption"></span>
+            </span>
+          </button>
+          <button id="enter"><span>New game</span></button>
+          <button id="controls"><span>Options</span></button>
+          <button id="vr" class="vr" hidden aria-describedby="vr-guide"><svg aria-hidden="true" width="22" height="18" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h14q3 0 3 3l1 7q0 3-3 3h-3q-1.5 0-3-2.5l-1-1.5q-1-1.5-2 0l-1 1.5Q8.5 17 7 17H4q-3 0-3-3l1-7q0-3 3-3Z"/><path d="M7 8h10" opacity=".6"/></svg>Enter VR</button>
+          <div id="vr-guide" hidden>Left stick to move · Right stick to turn<br>Hold a pinch to walk · Swipe a pinch sideways to turn</div>
+        </nav>
+      </div>
+      <div class="footer" id="guide"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 16v-5a9 9 0 0 1 18 0v5M3 13q0-2 2-2h2v9H5q-2 0-2-2zM21 13q0-2-2-2h-2v9h2q2 0 2-2z"/></svg>Headphones recommended</div>
+    </section>
+    <dialog id="new-confirm" aria-labelledby="confirm-title" aria-describedby="confirm-copy">
+      <svg class="seal-mark" aria-hidden="true"><use href="#ormes"/></svg>
+      <h2 id="confirm-title">Start a new game?</h2>
+      <p id="confirm-copy">Your current save and notebook will be replaced. Your photographs will stay in the album.</p>
+      <form method="dialog" class="actions"><button value="cancel" autofocus>Cancel</button><button class="enter" value="new">New game</button></form>
+    </dialog>
+    <button id="pause" aria-label="Pause" hidden><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M5 4h3.5v12H5zM12 4h3.5v12H12z"/></svg></button>
+    <button id="torch-toggle" aria-label="Flashlight" aria-pressed="false" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6h10v4l-2 2v10H9V12l-2-2zM9 10h6M12 14v2M12 1v2m-5-2 1 2m9-2-1 2"/></svg>
+    </button>
+    <button id="sprint" aria-label="Sprint or swim faster" aria-pressed="false" hidden>
+      <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="16" cy="3.9" r="2.1" fill="currentColor" stroke="none"/>
+        <path d="M5.5 9.5 9 6.7l4.7 1.1 3.5 4 4.2-.9M13.7 7.8l-4.1 6 5.8 2 1.1 5.4M9.6 13.8 7 18l-5-.6"/>
+      </svg>
+    </button>
+    <button id="jump" aria-label="Jump, surface or climb out" hidden>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 16V3M6 9l6-6 6 6M5 20.5h14"/>
+      </svg>
+    </button>
+    <button id="dip" aria-label="Dive or float" aria-pressed="false" hidden>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="dip-arrow" d="M12 2.5V11M8.2 7.2 12 11l3.8-3.8"/>
+        <path d="M2 14q2.5 2.5 5 0t5 0 5 0 5 0M2 19q2.5 2.5 5 0t5 0 5 0 5 0"/>
+      </svg>
+    </button>
+    <aside id="panel" class="screen" aria-label="Pause and options" hidden>
+      <div id="pause-menu" hidden>
+        <div class="imprint" lang="fr"><svg aria-hidden="true"><use href="#ormes"/></svg><span id="current-place"></span></div>
+        <div class="titles">
+          <h2>Paused</h2>
+          <nav class="choices" aria-label="Pause menu">
+            <button id="resume"><span>Resume</span></button>
+            <button id="pause-items" hidden><span>Inventory</span></button>
+            <button id="save"><span>Save game</span></button>
+            <button id="pause-options"><span>Options</span></button>
+            <button id="home"><span>Main menu</span></button>
+          </nav>
+        </div>
+        <div class="footer" id="save-status" role="status"></div>
+      </div>
+      <section id="options" hidden aria-label="Options">
+        <div class="bar"><h2>Options</h2><button id="close" class="back"><svg aria-hidden="true"><use href="#arrow"/></svg>Back</button></div>
+        <nav id="categories" aria-label="Options categories">
+          <button data-section="display" aria-pressed="true">Display</button>
+          <button data-section="camera" aria-pressed="false">Camera</button>
+          <button data-section="controls" aria-pressed="false">Controls</button>
+          <button data-section="debug" aria-pressed="false">Debug</button>
+        </nav>
+        <div class="settings">
+        <div data-page="display">
+      <label>Quality<select id="quality"><option value="low">Performance</option><option value="smooth" title="Full effects at up to 2.5 megapixels">Smooth</option><option value="balanced">Balanced</option><option value="high" selected>Native</option><option value="ultra">Ultra</option></select></label>
+      <label>Anti-aliasing<select id="aa">
+        <option value="temporal">Temporal</option>
+        <option value="hybrid">Temporal + FXAA</option>
+        <option value="advanced" selected>Temporal Advanced</option>
+        <option value="advanced-fxaa">Temporal Advanced + FXAA</option>
+        <option value="fxaa">FXAA only</option>
+      </select></label>
+      <label for="sharpness">Sharpness <output for="sharpness"></output><input id="sharpness" type="range" min="0" max="1.5" step=".05" value=".95"></label>
+      <label>Bounced light<input type="checkbox" id="gi" checked></label>
+      <label>Light shafts<input type="checkbox" id="air" checked></label>
+      <label>Reflections<input type="checkbox" id="reflections" checked></label>
+      <label id="hdr-line">HDR output<input type="checkbox" id="hdr" aria-describedby="display" disabled></label>
+      <div id="display" class="meta" role="status"></div>
+        </div>
+        <div data-page="camera" hidden>
+      <label>Camera guidance<select id="guidance" aria-describedby="guidance-note">
+        <option value="full">Full</option>
+        <option value="still">Still</option>
+        <option value="off">Off</option>
+      </select></label>
+      <p class="option-note" id="guidance-note">Near a clue, Full adds a double image. Still marks the edge without motion.</p>
+      <label for="exposure">Exposure <output id="stops" for="exposure">0 EV</output><input id="exposure" type="range" min="-2" max="2" step=".1" value="0"></label>
+      <label for="bodycam">Bodycam lens <output for="bodycam"></output><input id="bodycam" type="range" min="0" max="1" step=".05" value="1"></label>
+      <label for="motion">Body movement <output for="motion"></output><input id="motion" type="range" min="0" max="1" step=".05" value="1"></label>
+      <label for="motion-blur">Motion blur <output for="motion-blur"></output><input id="motion-blur" type="range" min="0" max="1" step=".05" value="1"></label>
+      <label id="photo-size">Photograph size<select id="negative-edge">
+        <option value="0">Match game</option>
+        <option value="3840">4K · 3840 px</option>
+        <option value="7680">8K · 7680 px</option>
+      </select></label>
+      <div class="photo">
+        <button id="still" title="Save a HUD-free JPEG at the current resolution"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg> <span id="shutter">Save still</span></button>
+        <div id="dimensions" class="meta"></div>
+      </div>
+        </div>
+        <div data-page="controls" hidden>
+      <label>Sound<input type="checkbox" id="sound" checked></label>
+      <label>Sound captions<input type="checkbox" id="captions" aria-describedby="captions-note" checked></label>
+      <p class="option-note" id="captions-note">Show sound cues even when muted.</p>
+      <label>Flashlight<input type="checkbox" id="torch"></label>
+          <div id="keys">
+            <h3>Exploration</h3>
+            <p>Move · Look <span>WASD · Mouse or arrows</span></p>
+            <p>Run or swim faster <span>Shift</span></p>
+            <p>Jump, surface or climb out <span>Space</span></p>
+            <p>Crouch or dive <span>C</span></p>
+            <p>Interact or use ladder <span>E</span></p>
+            <p>Flashlight <span>F</span></p>
+            <p>Pause · Full screen <span>Esc · Shift + F</span></p>
+            <h3>Personal effects</h3>
+            <p>Inventory <span>I or Tab</span></p>
+            <p>Inspect or magnify an item <span>Space</span></p>
+            <p>Notebook <span>N</span></p>
+            <p>Turn a page <span>← or →</span></p>
+            <h3>Photography</h3>
+            <p>Equip or stow camera <span>V</span></p>
+            <p>Raise or lower camera <span>Right-click or Q</span></p>
+            <p>Take a photograph <span>Click or Enter</span></p>
+            <p>Lock focus <span>Hold left click</span></p>
+            <p>Zoom <span>Scroll or − / +</span></p>
+            <p>Exposure · Aperture <span>[ ] · R</span></p>
+            <p>Flash · Film stock <span>B · X</span></p>
+            <p>Focus mode <span>M</span></p>
+            <p>Focus distance <span>Shift + scroll or , / .</span></p>
+          </div>
+      <div id="vr-settings" hidden>
+        <button id="vr-resume" class="vr">Enter VR</button>
+        <p><b>Controllers</b> Left stick to move, right to turn. Left grip to run, right to dive. A to jump or surface. Right trigger to interact, left for the light. Hold B to leave.</p>
+        <p><b>Hands</b> Hold a pinch to walk where you look. Swipe a pinch sideways to turn. Look down while swimming to dive. Pinch both hands to jump or surface. Tap to interact or toggle the light.</p>
+      </div>
+        </div>
+        <div data-page="debug" hidden>
+          <label class="travel">Travel to
+          <select id="arrival" aria-label="Starting point">
+            <option value="">Piscine des Ormes</option>
+            <option value="filters">Filtration</option>
+            <option value="basin2">Bassin n° 2</option>
+            <option value="splash">Pataugeoire</option>
+            <option value="gallery2">Galerie vitrée</option>
+            <option value="maison">Le Pavillon</option>
+            <option value="porte">La porte</option>
+            <option value="apesanteur">L’Apesanteur</option>
+            <option value="orangerie">L’Apesanteur · L’Orangerie</option>
+            <option value="lecture">L’Apesanteur · Salon de lecture</option>
+            <option value="douches">L’Apesanteur · Les Douches</option>
+            <option value="hammam">L’Apesanteur · Le Hammam</option>
+            <option value="cabine">L’Apesanteur · La Cabine</option>
+            <option value="belvedere">L’Apesanteur · Le Belvédère</option>
+            <option value="contre-pente">La Renverse · À contre-pente</option>
+            <option value="renverse">La Renverse</option>
+            <option value="bascule">La Renverse · La Bascule</option>
+            <option value="traversee">La Renverse · La Traversée</option>
+            <option value="plafond">La Renverse · Le Retour</option>
+            <option value="iris">Bassin des Iris</option>
+            <option value="bains">Les Bains Infinis</option>
+            <option value="archive">Salle des films</option>
+            <option value="foyer3">Foyer des Naïades</option>
+            <option value="theatre">Théâtre d’eau</option>
+            <option value="regie">La Régie</option>
+            <option value="plunge">Le Plongeoir</option>
+            <option value="jardin">Jardin d’hiver</option>
+            <option value="marees">Les Marées</option>
+            <option value="embruns">Les Marées · Les Embruns</option>
+            <option value="maree-basse">Le Grand Large · L’arrivée</option>
+            <option value="grand-large">Le Grand Large</option>
+            <option value="rade">Le Grand Large · La rade</option>
+            <option value="escadre">Le Grand Large · Le convoi</option>
+            <option value="sillage">Le Grand Large · Le sillage</option>
+            <option value="remous">Le Grand Large · Les remous</option>
+            <option value="noroit">Le Grand Large · À contre-jour</option>
+            <option value="surveillance">Le Grand Large · La Surveillance</option>
+            <option value="eclipse">Le Grand Large · L’éclipse</option>
+            <option value="dix-metres">Le Grand Large · Dix mètres</option>
+            <option value="submersion">Le Grand Large · Le Grand Saut</option>
+            <option value="anse">Le Grand Large · Le port de pêche</option>
+            <option value="cinq-metres">Le Grand Large · Cinq mètres</option>
+            <option value="corniche">Le Grand Large · La corniche</option>
+            <option value="entre-deux">Le Grand Large · Entre deux eaux</option>
+            <option value="armement">Le Grand Large · Le cargo</option>
+            <option value="lanterne">Le Grand Large · La lanterne</option>
+            <option value="phare">Le Grand Large · Le Phare</option>
+            <option value="ecume">Les Marées · Écume</option>
+            <option value="promenade">Les Marées · Promenade</option>
+            <option value="nocturne">La Nocturne</option>
+            <option value="traverse">La Nocturne · La Traverse</option>
+            <option value="diner">La Nocturne · Le Diner</option>
+            <option value="flipper">La Nocturne · Salle de jeux</option>
+            <option value="minuit">La Nocturne · À fleur d’eau</option>
+            <option value="deluge">Le Déluge</option>
+            <option value="arcade">Le Déluge · L’Arcade</option>
+            <option value="vitrines">Le Déluge · Les Vitrines</option>
+            <option value="boulangerie">Le Déluge · L’Épi doré</option>
+            <option value="rupture">Le Déluge · L’Orage</option>
+            <option value="balcon">Le Déluge · Le Balcon</option>
+            <option value="plongeon">Le Déluge · La Brèche</option>
+            <option value="mezzanine">Le Déluge · La Coursive</option>
+            <option value="trop-pleins">Le Déluge · Les Trop-pleins</option>
+            <option value="halles">Le Déluge · Les Halles</option>
+            <option value="caisse">Le Déluge · Caisse 02</option>
+          </select>
+          </label>
+          <div class="actions">
+            <button id="copy-link">Copy link</button>
+            <button id="travel" class="enter">Travel</button>
+          </div>
+          <p>Current location · <span id="place"></span></p>
+          <button id="reset">Restart location</button>
+        </div>
+        </div>
+      </section>
+    </aside>
+    <button id="ladder-action" class="meta" hidden></button>
+    <div id="transit" class="meta" hidden role="status"></div>
+    <div id="toast" role="status"></div>
+  </main>
+</body>
+</html>

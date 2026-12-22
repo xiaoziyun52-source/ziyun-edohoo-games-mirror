@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 596 334" fill-rule="evenodd" stroke-linejoin="round">
+  <title>Sunbreak Skate</title>
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff79a"/><stop offset=".3" stop-color="#ffcc46"/><stop offset="1" stop-color="#ff6c49"/>
+    </linearGradient>
+    <linearGradient id="foam" x2="0" y2="1">
+      <stop stop-color="#fffef6"/><stop offset=".65" stop-color="#fffef6"/>
+      <stop offset=".66" stop-color="#d9f9f6"/><stop offset="1" stop-color="#b1f3eb"/>
+    </linearGradient>
+    <linearGradient id="mango" x2="0" y2="1">
+      <stop stop-color="#fff49c"/><stop offset=".48" stop-color="#ffde50"/>
+      <stop offset=".5" stop-color="#ffcb39"/><stop offset="1" stop-color="#ff9c31"/>
+    </linearGradient>
+    <path id="s" d="M17 0H60V19H24V36H46L59 48V84L46 97H1V77H36V59H14L1 47V16Z"/>
+    <path id="k" d="M0 0H24V37L40 0H66L41 47L63 97H36L24 61V97H0Z"/>
+    <path id="a" d="M0 97L15 0H54L65 97H40L39 79H26L24 97ZM28 60H38L34 21H32Z"/>
+    <path id="e" d="M0 0H54V20H24V38H49V57H24V77H54V97H0Z"/>
+    <g id="top">
+      <use xlink:href="#s"/>
+      <path transform="translate(64)" d="M0 0H24V77H36V0H60V82L46 97H14L0 83Z"/>
+      <path transform="translate(129)" d="M0 0H24L41 48L39 0H61V97H38L20 48L22 97H0Z"/>
+      <path transform="translate(195)" d="M0 0H47L60 12V39L51 47L61 54V83L47 97H0ZM24 19V38H36V19ZM24 56V78H37V56Z"/>
+      <path transform="translate(261)" d="M0 0H47L60 12V48L49 58L63 97H36L25 62H24V97H0ZM24 19V43H36V19Z"/>
+      <use xlink:href="#e" x="326"/>
+      <use xlink:href="#a" x="382"/>
+      <use xlink:href="#k" x="451"/>
+    </g>
+    <g id="bottom">
+      <use xlink:href="#s"/>
+      <use xlink:href="#k" x="65"/>
+      <use xlink:href="#a" x="127"/>
+      <path transform="translate(187)" d="M0 0H61V21H43V97H18V21H0Z"/>
+      <use xlink:href="#e" x="252"/>
+    </g>
+    <g id="letters">
+      <use xlink:href="#top" transform="translate(68 82) skewX(-13)"/>
+      <use xlink:href="#bottom" transform="translate(144 184) skewX(-13) scale(1.16 1.05)"/>
+    </g>
+    <path id="shine" d="M0 -19Q2 -3 15 0Q2 3 0 19Q-2 3 -15 0Q-2 -3 0 -19Z"/>
+    <path id="wake" d="M39 188H512L456 287Q327 278 131 313L150 285L19 303L113 271L129 232H62L91 217H25L80 204Z"/>
+  </defs>
+  <g transform="rotate(-5 298 167)">
+    <g transform="translate(307 106)" stroke="#fffef3" stroke-width="6">
+      <path fill="#ffbc36" d="M-122 -31L-169 -57L-88 -43L-117 -81L-45 -53L-47 -97L-12 -57L26 -99L33 -61L112 -92L68 -49L165 -66L119 -27L204 -22L173 11H-191L-211 -23Z"/>
+      <path d="M-85 -8a85 82 0 0 1 170 0Z" fill="url(#sun)"/>
+      <path d="M-113 -19H65M13 -45H104M-57 -54H-26" fill="none"/>
+    </g>
+    <g fill="#132d50" stroke="#fffef5" stroke-width="19">
+      <use xlink:href="#wake"/><use xlink:href="#letters" y="9"/><use xlink:href="#letters"/>
+    </g>
+    <g fill="#132d50" stroke="#132d50" stroke-width="11">
+      <use xlink:href="#wake"/><use xlink:href="#letters" y="9"/><use xlink:href="#letters"/>
+    </g>
+    <path fill="#26e6cf" d="M24 301L160 251L115 280L145 275ZM140 306Q245 278 475 277Q330 284 140 306ZM46 211L144 190L128 210ZM61 227L127 216L124 227Z"/>
+    <use xlink:href="#letters" transform="translate(-3 5)" fill="#158f99"/>
+    <use xlink:href="#top" transform="translate(68 82) skewX(-13)" fill="url(#foam)"/>
+    <use xlink:href="#bottom" transform="translate(144 184) skewX(-13) scale(1.16 1.05)" fill="url(#mango)"/>
+    <path fill="#fffef8" d="M165 186H193L174 191H161ZM260 186H294L272 191H258ZM437 186H496L492 191H436ZM113 84H181L149 88H113Z"/>
+    <use xlink:href="#shine" transform="translate(525 59) scale(1.6)" fill="#fffdf2"/>
+    <use xlink:href="#shine" transform="translate(49 244) scale(.65)" fill="#fffdf2"/>
+    <use xlink:href="#shine" transform="translate(92 47)" fill="#fffdf2"/>
+    <use xlink:href="#shine" transform="translate(510 233) scale(.85)" fill="#fffdf2"/>
+  </g>
+</svg>

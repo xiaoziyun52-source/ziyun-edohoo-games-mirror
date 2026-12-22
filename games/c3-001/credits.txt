@@ -1,0 +1,64 @@
+JOZI RUSH  /  GAUTENG TAXI RUN
+An original game for Thami. The roads, rules, trip times and ticket amounts are fictional.
+The three starting areas are connected by motorways on a compressed map of Gauteng.
+
+Game engine
+Three.js — MIT, see three-license.txt.
+Barlow Condensed and Space Grotesk fonts — OFL, see barlow-license.txt and space-license.txt.
+Original high-roof minibus model and livery based on the reference provided by Thami.
+Voices synthesised locally using Qwen3-TTS CustomVoice. Characters and dialogue are fictional.
+Custom storefront, architecture and tree atlases created with OpenAI image generation.
+
+Traffic models by vinish.dev, licensed under Creative Commons Attribution 4.0
+https://vinish.dev/free-3d-models/realistic-cars
+https://creativecommons.org/licenses/by/4.0/
+Executive Sedan, Luxury SUV, Hot Hatchback, Sport Sedan, Boxy Off-Roader and Electric Fastback.
+We optimised the geometry for exterior views, converted the materials, set up the axles,
+and added local plates, light effects, paint colours and a police livery.
+
+People, accessories and street objects from Mint (CC0)
+We adapted the scale, geometry, textures, skin weights, clothes, poses and accessories
+for the game. We also baked occlusion and made the animation rigs.
+https://mint.gg/free-3d-models/realistic-young-black-woman
+https://mint.gg/free-3d-models/man-with-afro
+https://mint.gg/free-3d-models/elderly-black-man
+https://mint.gg/free-3d-models/male-nurse-in-scrubs
+https://mint.gg/free-3d-models/realistic-young-indian-woman
+https://mint.gg/free-3d-models/female-athlete-character
+https://mint.gg/free-3d-models/man-in-cargo-pants
+https://mint.gg/free-3d-models/traffic-police-officer
+https://mint.gg/free-3d-models/wheeled-trash-bin
+https://mint.gg/free-3d-models/steel-street-bollard
+https://mint.gg/free-3d-models/cast-iron-manhole-cover
+https://mint.gg/free-3d-models/red-fire-hydrant
+https://mint.gg/free-3d-models/street-electrical-box
+https://mint.gg/free-3d-models/boxwood-hedge-section
+https://mint.gg/free-3d-models/slatted-park-bench
+https://mint.gg/free-3d-models/bus-stop-shelter
+https://mint.gg/free-3d-models/metal-street-tree-guard
+https://mint.gg/free-3d-models/open-black-umbrella
+https://mint.gg/free-3d-models/laptop-backpack
+https://mint.gg/free-3d-models/canvas-tote-bag
+https://mint.gg/free-3d-models/brown-leather-satchel
+https://mint.gg/free-3d-models/small-crossbody-bag
+
+Environment and surface scans from Poly Haven (CC0)
+https://polyhaven.com/a/asphalt_02 — Rob Tuytel
+https://polyhaven.com/a/clean_asphalt — Dimitrios Savva
+https://polyhaven.com/a/concrete_pavement and https://polyhaven.com/a/brick_pavement_02 — Charlotte Baglioni
+https://polyhaven.com/a/gravel_road — Amal Kumar
+https://polyhaven.com/a/road_damaged — Dimitrios Savva
+https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky — Greg Zaal and Jarod Guest
+https://polyhaven.com/a/urban_street_02 — Andreas Mischok
+
+Facade materials by ambientCG (CC0)
+https://ambientcg.com/view?id=Facade001
+https://ambientcg.com/view?id=Facade006
+https://ambientcg.com/view?id=Facade021A
+https://ambientcg.com/view?id=Facade022A
+https://ambientcg.com/view?id=Facade025A
+
+In-game promotion of Culture Creatives apps, with artwork from their South African App Store listings
+https://apps.apple.com/za/app/re5-master-app/id6749253035
+https://apps.apple.com/za/app/petcare-daily-pet-care/id6797555478
+https://apps.apple.com/za/app/bizprofile/id6842180720

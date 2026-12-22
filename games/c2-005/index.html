@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a121c" />
+    <meta name="description" content="Ride or drive trains on all 16 lines of the Paris Métro. Watch the trailer, explore the network map and play in your browser." />
+    <link rel="icon" type="image/svg+xml" href="./m.svg">
+    <title>Métro Paris — Paris Métro Simulator</title>
+    <style>html,body{background:#0b1117;color:white;margin:0;overflow:hidden}#world{display:block;width:100vw;height:100dvh;touch-action:none}#loading{position:fixed;inset:0;z-index:100;background:#0e1722;display:flex;gap:18px;align-items:center;justify-content:center;flex-direction:column;font:500 13px system-ui;transition:opacity .45s;color:#b7c9d7}.load-brand{display:flex;align-items:center;gap:12px;color:white;font:710 32px "Inter Variable",Arial,sans-serif;letter-spacing:-1.6px}.load-brand .mark{border-radius:50%;width:49px;height:49px;display:grid;place-items:center;background:#ffd02d;color:#0b1621;font-size:33px;font-weight:800}.load-track{height:3px;background:#253345;border-radius:4px;width:240px;overflow:hidden;margin-top:8px}#bar{width:4%;background:#ffd02d;height:100%;transition:width .4s}.ready #loading{opacity:0;pointer-events:none}</style>
+    <script type="module" crossorigin src="./assets/index-CM3uJJ8g.js"></script>
+  </head>
+  <body>
+    <template id="simulator">
+    <canvas id="world" aria-label="Interactive three-dimensional view of the Paris Métro"></canvas>
+    <div id="interface"></div>
+    <div id="loading" role="status"><div class="load-brand"><span class="mark">M</span>Métro Paris</div>
+      <div class="load-track"><div id="bar"></div></div><span id="loading-text">Preparing the network</span>
+    </div>
+    </template>
+    <noscript>Enable JavaScript to play Métro Paris. <a style="color:#ffd02d" href="./cinema/metro-paris.mp4?cut=3">Watch the trailer</a></noscript>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs><mask id="cut"><path fill="white" d="M0 0h64v64H0z"/><circle cx="32" cy="32" r="11"/></mask></defs>
+ <rect width="64" height="64" rx="8" fill="#171b1b"/>
+ <g mask="url(#cut)" transform="rotate(-8,32,32)"><path fill="#d93022" d="M3 11h58v14H3z"/><path fill="#f3e8cd" d="M3 25h58v14H3z"/><path fill="#2b7251" d="M3 39h58v14H3z"/></g>
+</svg>

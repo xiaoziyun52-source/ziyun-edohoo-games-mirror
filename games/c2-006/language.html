@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SUDESTADA — Buenos Aires</title>
+<meta name="theme-color" content="#0e151c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101518'/%3E%3Cpath d='M4 22L12 8H17L9 22ZM12 22L20 8H25L17 22ZM20 22L28 8L23 22Z' fill='%23ffbc42'/%3E%3C/svg%3E">
+<meta name="description" content="Sudestada. Despejá las terrazas y reconectá Buenos Aires en este FPS para navegador.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Sudestada">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="game.css">
+<link rel="preload" href="assets/type/anton400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/type/ibm-plex-mono500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/type/barlow500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/type/barlow700.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<canvas id="view" tabindex="-1" aria-label="Sudestada"></canvas>
+<canvas id="hud"></canvas>
+<div id="ui"></div>
+<div id="touch" class="hide"></div>
+<div id="loading"><strong>SUDESTADA</strong><b><i></i></b><span>0%</span></div>
+<!-- Game licenses and credits in assets/CREDITS.txt -->
+<script src="game.js" defer></script>
+</body>
+</html>

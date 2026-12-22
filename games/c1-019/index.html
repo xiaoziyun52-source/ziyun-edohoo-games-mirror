@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" class="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser Drone vs. Spider Swarm</title>
+<meta name="description" content="A hand-inked laser drone holds a retreating dystopian boulevard against a climbing spider swarm.">
+<script type="importmap">
+{"imports": {"three": "./vendor/three/three.module.js",
+             "three/addons/": "./vendor/three/addons/"}}
+</script>
+<style>
+:root { --paper:#fbfaf6; --ink:#161616; --rule:#d9d6cc; --muted:#6b6a64; }
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; overflow:hidden; }
+body { background:var(--paper); color:var(--ink); font:15px/1.45 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif; }
+#stage { position:fixed; inset:0; background:#fff; overflow:hidden; }
+#stage canvas { display:block; width:100%; height:100%; touch-action:none; cursor:none; }
+.mark { position:absolute; width:14px; height:14px; border:0 solid var(--ink); pointer-events:none; }
+.mark.tl { top:10px; left:10px; border-top-width:1px; border-left-width:1px; }
+.mark.tr { top:10px; right:10px; border-top-width:1px; border-right-width:1px; }
+.mark.bl { bottom:10px; left:10px; border-bottom-width:1px; border-left-width:1px; }
+.mark.br { bottom:10px; right:10px; border-bottom-width:1px; border-right-width:1px; }
+#status { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); margin:0; padding:8px 14px; border:1px solid var(--ink); background:var(--paper);
+          font-size:14px; letter-spacing:0.04em; }
+
+/* The reticle: a hand-drawn ring and ticks in ink with a paper halo, centred on the pointer. */
+#reticle { position:fixed; left:0; top:0; width:44px; height:44px; margin:-22px 0 0 -22px; pointer-events:none; z-index:3; will-change:transform; }
+#reticle path { fill:none; stroke-linecap:round; }
+#reticle .halo { stroke:var(--paper); stroke-width:4.5; opacity:0.85; }
+#reticle .ink { stroke:var(--ink); stroke-width:1.6; }
+
+/* The side HUD. */
+#hud { position:absolute; top:24px; right:24px; width:236px; padding:14px 16px 16px; background:rgba(251,250,246,0.9); border:1px solid var(--ink); z-index:2;
+       pointer-events:none; font-variant-numeric:tabular-nums; }
+#hud h1 { margin:0 0 12px; font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; }
+.stat { display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:7px 0; border-top:1px solid var(--rule); }
+.stat .label { font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+.stat output { font-size:24px; font-weight:600; line-height:1.1; }
+#pips { display:flex; gap:4px; margin-left:auto; }
+#pips span { width:10px; height:10px; border:1px solid var(--ink); }
+#pips span.on { background:var(--ink); }
+.latched-row { flex-wrap:wrap; }
+.latched-row output { font-size:20px; }
+#shake { margin:10px 0 0; padding:7px 8px; background:var(--ink); color:var(--paper); font-size:14px; font-weight:700; letter-spacing:0.14em; text-align:center;
+         animation:blink 0.5s steps(2, jump-none) infinite; }
+@keyframes blink { 50% { background:var(--paper); color:var(--ink); outline:1px solid var(--ink); outline-offset:-1px; } }
+@media (prefers-reduced-motion: reduce) { #shake { animation:none; } }
+.legend { margin:12px 0 0; padding:10px 0 0; border-top:1px solid var(--rule); display:grid; grid-template-columns:auto 1fr; gap:5px 10px; font-size:12px; color:var(--muted); }
+.legend dt { white-space:nowrap; }
+.legend dd { margin:0; }
+kbd { font:inherit; font-size:11px; line-height:1; padding:2px 5px; border:1px solid var(--rule); background:#fff; color:var(--ink); }
+
+/* The game over card. */
+#over { position:absolute; inset:0; display:grid; place-items:center; padding:16px; background:rgba(251,250,246,0.55); z-index:4; }
+#over[hidden] { display:none; }
+.card { position:relative; width:min(380px, 100%); padding:26px 24px 24px; background:var(--paper); border:1px solid var(--ink); }
+.card .mark { width:12px; height:12px; }
+.card .mark.tl { top:-6px; left:-6px; } .card .mark.tr { top:-6px; right:-6px; } .card .mark.bl { bottom:-6px; left:-6px; } .card .mark.br { bottom:-6px; right:-6px; }
+.card h2 { margin:0 0 4px; font-size:28px; letter-spacing:-0.01em; }
+.card p { margin:0 0 16px; color:var(--muted); font-size:14px; }
+.card dl { display:grid; grid-template-columns:1fr 1fr; gap:1px; margin:0 0 20px; background:var(--rule); border:1px solid var(--rule); }
+.card dl div { background:var(--paper); padding:10px 12px; }
+.card dt { font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+.card dd { margin:2px 0 0; font-size:30px; font-weight:600; font-variant-numeric:tabular-nums; }
+#again { font:inherit; font-size:15px; font-weight:600; width:100%; padding:10px 14px; border:1px solid var(--ink); border-radius:0; background:var(--ink); color:var(--paper); cursor:pointer; }
+#again:hover { background:#000; }
+#again:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+
+/* A phone: the HUD becomes a band across the top. */
+@media (max-width:640px) {
+  #hud { top:12px; left:12px; right:12px; width:auto; padding:8px 10px; display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); column-gap:10px; }
+  #hud h1, .legend { display:none; }
+  .stat { display:block; padding:0; border-top:0; min-width:0; }
+  .stat .label { display:block; font-size:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .stat output { font-size:19px; }
+  .latched-row output { font-size:17px; }
+  #pips { display:none; }
+  #shake { grid-column:1 / -1; margin-top:6px; padding:4px; font-size:13px; }
+  .mark.tl, .mark.tr { display:none; }
+}
+.night { --ink:#d5e6ed; --paper:#09121a; --rule:#31424b; --muted:#a3b5be; }
+.night #stage, .night kbd { background:var(--paper); }
+.night #hud { background:rgba(3,10,16,.68); border-color:#40525c; }
+@media (min-width:641px) {
+  .night #hud { width:210px; padding:10px 12px; }
+  .night #hud h1 { margin-bottom:7px; font-size:11px; }
+  .night .stat { padding:5px 0; }
+  .night .stat output { font-size:18px; }
+  .night .stat .label { font-size:10px; }
+  .night #pips span { width:7px; height:7px; }
+  .night .legend { margin-top:6px; padding-top:8px; font-size:11px; gap:4px 8px; }
+}
+.night #over { background:rgba(1,5,10,.52); }
+.night #again:hover { background:white; }
+.night #reticle .ink { stroke:#bef8ff; }
+.night #reticle { width:34px; height:34px; margin:-17px 0 0 -17px; opacity:.76; }
+.switches { position:absolute; z-index:3; left:22px; bottom:22px; display:flex; gap:6px; }
+.switches button { font:inherit; font-size:12px; background:var(--paper); color:var(--ink); border:1px solid var(--rule); padding:6px 10px; cursor:pointer; }
+.switches kbd { margin-right:6px; }
+.night .switches button { background:rgba(3,10,16,.7); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <span class="mark tl"></span><span class="mark tr"></span><span class="mark bl"></span><span class="mark br"></span>
+  <div class="switches">
+    <button type="button" id="lighting" aria-pressed="true" aria-keyshortcuts="N"><kbd>N</kbd>Night mode</button>
+    <button type="button" id="sound" aria-label="Sound" aria-pressed="true" aria-keyshortcuts="M"><kbd>M</kbd><span>Sound on</span></button>
+  </div>
+  <aside id="hud" aria-label="Game status" data-latched="0">
+    <h1>Laser drone</h1>
+    <div class="stat"><span class="label">Kills</span><output id="kills" aria-live="off">0</output></div>
+    <div class="stat"><span class="label">Time survived</span><output id="time">00:00</output></div>
+    <div class="stat latched-row"><span class="label">Latched</span><span id="pips" aria-hidden="true"><span></span><span></span><span></span></span><output id="latched">0 / 3</output></div>
+    <p id="shake" role="alert" hidden>SHAKE A / D!</p>
+    <dl class="legend">
+      <dt><kbd>W</kbd> <kbd>S</kbd></dt><dd>Climb, descend</dd>
+      <dt><kbd>A</kbd> <kbd>D</kbd></dt><dd>Strafe, shake off</dd>
+      <dt>Pointer</dt><dd>Aim</dd>
+      <dt><kbd>Space</kbd> / click</dt><dd>Fire laser</dd>
+    </dl>
+  </aside>
+  <div id="over" role="dialog" aria-modal="true" aria-labelledby="over-title" hidden>
+    <div class="card">
+      <span class="mark tl"></span><span class="mark tr"></span><span class="mark bl"></span><span class="mark br"></span>
+      <h2 id="over-title">Game over</h2>
+      <p>Three spiders dragged the drone down.</p>
+      <dl>
+        <div><dt>Kills</dt><dd id="over-kills">0</dd></div>
+        <div><dt>Time survived</dt><dd id="over-time">00:00</dd></div>
+      </dl>
+      <button id="again" type="button">Play again</button>
+    </div>
+  </div>
+  <p id="status" role="status">Loading the boulevard</p>
+</div>
+<svg id="reticle" viewBox="0 0 44 44" aria-hidden="true">
+  <path class="halo" d="M22 8.6c7.6-.3 13.5 5.6 13.4 13.3-.1 7.5-6 13.3-13.5 13.2-7.4 0-13.3-6.1-13.1-13.6.2-7 5.9-12.7 13.2-12.9M22 2.5v8M22 33.5v8M2.5 22h8M33.5 22h8"/>
+  <path class="ink" d="M22 8.6c7.6-.3 13.5 5.6 13.4 13.3-.1 7.5-6 13.3-13.5 13.2-7.4 0-13.3-6.1-13.1-13.6.2-7 5.9-12.7 13.2-12.9M22 2.5v8M22 33.5v8M2.5 22h8M33.5 22h8M21.2 22.3l1.5-.6"/>
+</svg>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

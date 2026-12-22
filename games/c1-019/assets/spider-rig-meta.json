@@ -1,0 +1,528 @@
+{
+  "coordinateSystem": {
+    "space": "glTF / Three.js right-handed Y-up",
+    "mappingFromBlender": "gx = bx, gy = bz, gz = -by",
+    "forwardAxis": "+Z (eye faces +Z in rest pose)",
+    "upAxis": "+Y",
+    "gibSpawnFormula": "worldPos = localOffsetFromBone.applyMatrix4(anchorBone.matrixWorld); worldQuat = anchorBone.worldQuat * invert(restBoneWorldQuat)",
+    "legCapsuleFormula": "start = startOffset.applyMatrix4(thighBone.matrixWorld); knee = kneeOffset.applyMatrix4(thighBone.matrixWorld); tip = tipOffset.applyMatrix4(shinBone.matrixWorld)",
+    "threeBoneNameNote": "Three.js GLTFLoader sanitizes dots out of bone names (e.g. 'thigh.FL' -> 'thighFL' via THREE.PropertyBinding.sanitizeNodeName)."
+  },
+  "sourceModel": "public/game/models/spider-swarm.glb",
+  "gibsModel": "public/game/models/spider-gibs.glb",
+  "stats": {
+    "sourceTris": 59082,
+    "sourceVerts": 55005,
+    "lodTris": 6368,
+    "lodVerts": 3718,
+    "boneCount": 27,
+    "clipCount": 7,
+    "textureSize": 2048
+  },
+  "restBounds": {
+    "min": [
+      -2.5809,
+      0.0016,
+      -1.4555
+    ],
+    "max": [
+      2.8273,
+      5.8475,
+      1.4706
+    ],
+    "width": 5.4082,
+    "height": 5.8459,
+    "depth": 2.9261,
+    "corpseHeight": 1.3488
+  },
+  "hitboxes": {
+    "eye": {
+      "bone": "pupil",
+      "offset": [
+        0.00507,
+        3.08005,
+        0.01662
+      ],
+      "radius": 0.5799,
+      "restWorldCenter": [
+        0.0051,
+        3.2984,
+        1.3638
+      ]
+    },
+    "body": {
+      "bone": "body",
+      "offset": [
+        0.00044,
+        1.22447,
+        0.23542
+      ],
+      "radius": 1.7197,
+      "restWorldCenter": [
+        0.0004,
+        3.3545,
+        0.2354
+      ]
+    },
+    "pelvis": {
+      "bone": "pelvis",
+      "offset": [
+        -0.00813,
+        0.34963,
+        0.347
+      ],
+      "radius": 0.9713,
+      "restWorldCenter": [
+        -0.0081,
+        1.7896,
+        0.347
+      ]
+    },
+    "legs": [
+      {
+        "id": "FL",
+        "thighBone": "thigh.FL",
+        "shinBone": "shin.FL",
+        "startOffset": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          -0.0,
+          1.05532,
+          0.0
+        ],
+        "tipOffset": [
+          -0.01082,
+          1.5806,
+          -0.0111
+        ],
+        "radius": 0.3671
+      },
+      {
+        "id": "FR",
+        "thighBone": "thigh.FR",
+        "shinBone": "shin.FR",
+        "startOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          0.0,
+          1.05532,
+          0.0
+        ],
+        "tipOffset": [
+          0.01082,
+          1.5806,
+          -0.0111
+        ],
+        "radius": 0.3673
+      },
+      {
+        "id": "ML",
+        "thighBone": "thigh.ML",
+        "shinBone": "shin.ML",
+        "startOffset": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          -0.0,
+          1.4908,
+          -0.0
+        ],
+        "tipOffset": [
+          -0.01142,
+          1.58745,
+          -0.01211
+        ],
+        "radius": 0.4523
+      },
+      {
+        "id": "MR",
+        "thighBone": "thigh.MR",
+        "shinBone": "shin.MR",
+        "startOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          0.0,
+          1.4908,
+          -0.0
+        ],
+        "tipOffset": [
+          0.01142,
+          1.58745,
+          -0.01211
+        ],
+        "radius": 0.4535
+      },
+      {
+        "id": "RL",
+        "thighBone": "thigh.RL",
+        "shinBone": "shin.RL",
+        "startOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          0.0,
+          0.93748,
+          -0.0
+        ],
+        "tipOffset": [
+          -0.01083,
+          1.5798,
+          -0.01094
+        ],
+        "radius": 0.3777
+      },
+      {
+        "id": "RR",
+        "thighBone": "thigh.RR",
+        "shinBone": "shin.RR",
+        "startOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kneeOffset": [
+          -0.0,
+          0.93748,
+          -0.0
+        ],
+        "tipOffset": [
+          0.01083,
+          1.5798,
+          -0.01094
+        ],
+        "radius": 0.3788
+      }
+    ]
+  },
+  "gibs": [
+    {
+      "nodeName": "gib_body",
+      "anchorBone": "body",
+      "bones": [
+        "body",
+        "pupil",
+        "antenna_bead",
+        "antenna_bump",
+        "antenna_capsule",
+        "antenna_hatch",
+        "antenna_rod"
+      ],
+      "localOffsetFromBone": [
+        -0.01083,
+        1.18224,
+        0.14658
+      ],
+      "restBoneWorldQuat": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "restCom": [
+        -0.01083,
+        3.31224,
+        0.14658
+      ],
+      "radius": 3.2549,
+      "aabbHalfExtents": [
+        2.0731,
+        2.5353,
+        1.3483
+      ],
+      "triCount": 2844
+    },
+    {
+      "nodeName": "gib_pelvis",
+      "anchorBone": "pelvis",
+      "bones": [
+        "pelvis"
+      ],
+      "localOffsetFromBone": [
+        0.0001,
+        0.37774,
+        0.03008
+      ],
+      "restBoneWorldQuat": [
+        -0.0,
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "restCom": [
+        0.0001,
+        1.81774,
+        0.03008
+      ],
+      "radius": 0.9029,
+      "aabbHalfExtents": [
+        0.6745,
+        0.3778,
+        0.586
+      ],
+      "triCount": 284
+    },
+    {
+      "nodeName": "gib_arm_L",
+      "anchorBone": "upper_arm.L",
+      "bones": [
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L"
+      ],
+      "localOffsetFromBone": [
+        -0.13984,
+        1.27671,
+        0.1931
+      ],
+      "restBoneWorldQuat": [
+        -0.207182,
+        -0.405287,
+        -0.405287,
+        0.792818
+      ],
+      "restCom": [
+        2.16899,
+        3.60094,
+        0.05974
+      ],
+      "radius": 1.3603,
+      "aabbHalfExtents": [
+        0.9666,
+        1.011,
+        0.0823
+      ],
+      "triCount": 400
+    },
+    {
+      "nodeName": "gib_arm_R",
+      "anchorBone": "upper_arm.R",
+      "bones": [
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R"
+      ],
+      "localOffsetFromBone": [
+        -0.03861,
+        0.6639,
+        0.38717
+      ],
+      "restBoneWorldQuat": [
+        -0.549629,
+        0.497531,
+        0.497531,
+        0.450371
+      ],
+      "restCom": [
+        -1.97299,
+        2.96127,
+        0.05999
+      ],
+      "radius": 0.8389,
+      "aabbHalfExtents": [
+        0.7548,
+        0.4635,
+        0.0781
+      ],
+      "triCount": 296
+    },
+    {
+      "nodeName": "gib_leg_FL",
+      "anchorBone": "thigh.FL",
+      "bones": [
+        "thigh.FL",
+        "shin.FL"
+      ],
+      "localOffsetFromBone": [
+        0.20635,
+        0.88957,
+        -0.24752
+      ],
+      "restBoneWorldQuat": [
+        0.088824,
+        -0.591585,
+        -0.591585,
+        0.540522
+      ],
+      "restCom": [
+        1.05221,
+        1.22975,
+        1.17299
+      ],
+      "radius": 1.2393,
+      "aabbHalfExtents": [
+        0.6848,
+        1.2282,
+        0.8606
+      ],
+      "triCount": 398
+    },
+    {
+      "nodeName": "gib_leg_FR",
+      "anchorBone": "thigh.FR",
+      "bones": [
+        "thigh.FR",
+        "shin.FR"
+      ],
+      "localOffsetFromBone": [
+        -0.2061,
+        0.88987,
+        -0.24745
+      ],
+      "restBoneWorldQuat": [
+        0.088824,
+        0.591585,
+        0.591585,
+        0.540522
+      ],
+      "restCom": [
+        -1.05242,
+        1.23006,
+        1.17311
+      ],
+      "radius": 1.2396,
+      "aabbHalfExtents": [
+        0.6842,
+        1.2285,
+        0.8559
+      ],
+      "triCount": 398
+    },
+    {
+      "nodeName": "gib_leg_ML",
+      "anchorBone": "thigh.ML",
+      "bones": [
+        "thigh.ML",
+        "shin.ML"
+      ],
+      "localOffsetFromBone": [
+        0.01473,
+        1.35135,
+        -0.33511
+      ],
+      "restBoneWorldQuat": [
+        -0.315034,
+        -0.547848,
+        -0.547848,
+        0.54816
+      ],
+      "restCom": [
+        1.91075,
+        1.23128,
+        0.29095
+      ],
+      "radius": 1.5371,
+      "aabbHalfExtents": [
+        1.472,
+        1.2296,
+        0.3974
+      ],
+      "triCount": 476
+    },
+    {
+      "nodeName": "gib_leg_MR",
+      "anchorBone": "thigh.MR",
+      "bones": [
+        "thigh.MR",
+        "shin.MR"
+      ],
+      "localOffsetFromBone": [
+        -0.01475,
+        1.35443,
+        -0.33572
+      ],
+      "restBoneWorldQuat": [
+        -0.315034,
+        0.547848,
+        0.547848,
+        0.54816
+      ],
+      "restCom": [
+        -1.91382,
+        1.23131,
+        0.29164
+      ],
+      "radius": 1.5339,
+      "aabbHalfExtents": [
+        1.4775,
+        1.2297,
+        0.3933
+      ],
+      "triCount": 476
+    },
+    {
+      "nodeName": "gib_leg_RL",
+      "anchorBone": "thigh.RL",
+      "bones": [
+        "thigh.RL",
+        "shin.RL"
+      ],
+      "localOffsetFromBone": [
+        0.08535,
+        0.75932,
+        -0.30509
+      ],
+      "restBoneWorldQuat": [
+        -0.568875,
+        -0.127974,
+        -0.127974,
+        0.802263
+      ],
+      "restCom": [
+        0.82446,
+        1.22942,
+        -1.1609
+      ],
+      "radius": 1.2357,
+      "aabbHalfExtents": [
+        0.6168,
+        1.2278,
+        0.8485
+      ],
+      "triCount": 398
+    },
+    {
+      "nodeName": "gib_leg_RR",
+      "anchorBone": "thigh.RR",
+      "bones": [
+        "thigh.RR",
+        "shin.RR"
+      ],
+      "localOffsetFromBone": [
+        -0.08544,
+        0.75898,
+        -0.30494
+      ],
+      "restBoneWorldQuat": [
+        -0.568875,
+        0.127974,
+        0.127974,
+        0.802263
+      ],
+      "restCom": [
+        -0.82442,
+        1.22944,
+        -1.16052
+      ],
+      "radius": 1.2357,
+      "aabbHalfExtents": [
+        0.6081,
+        1.2278,
+        0.8425
+      ],
+      "triCount": 398
+    }
+  ]
+}

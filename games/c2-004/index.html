@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#130e35">
+  <meta name="description" content="Jugá al truco argentino contra la máquina. Partidas a 15 o 30 puntos, sin flor, con estética de arcade de los 80.">
+  <title>Truco Argentino · Pampa Arcade</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header>
+    <div id="brand">PAMPA ARCADE</div>
+    <button id="leave" class="square" aria-label="Volver al inicio" hidden></button>
+    <div class="tools">
+      <button id="sound" class="square"></button>
+      <button id="settings" class="square" aria-label="Configuración" title="Configuración"></button>
+    </div>
+  </header>
+  <main id="home">
+    <h1 aria-label="Truco Argentino">
+      <span id="logo"></span>
+      <span class="subtitle"><i></i>ARGENTINO<i></i></span>
+    </h1>
+    <div id="fan" aria-hidden="true">
+      <b class="spark s1"></b><b class="spark s2"></b><b class="spark s3"></b><b class="spark s4"></b>
+    </div>
+    <button id="start" class="primary"><span class="triangle"></span>JUGAR</button>
+    <button class="help plain">CÓMO JUGAR</button>
+    <span id="flag" aria-label="Argentina"></span>
+  </main>
+  <main id="game" hidden>
+    <section id="score"></section>
+    <div id="cpu" class="hand"></div>
+    <section id="table"></section>
+    <div id="status" role="status"></div>
+    <div id="mine" class="hand"></div>
+    <section id="actions"></section>
+    <footer>
+      <button id="history" class="plain">Historial</button>
+      <span id="points"></span>
+      <button class="help plain">Cómo jugar</button>
+    </footer>
+  </main>
+  <dialog id="modal">
+    <form method="dialog"><button class="close" aria-label="Cerrar">×</button></form>
+    <h2></h2>
+    <div id="body"></div>
+  </dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6dd70ebbd695f23',t:'MTc5NzkyNDgzNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='cdn-cgi/challenge-platform/scripts/jsd/main.js',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

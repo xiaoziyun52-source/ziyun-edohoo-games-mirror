@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#a9dfff"/>
+      <stop offset=".65" stop-color="#d2f3ff"/>
+      <stop offset="1" stop-color="#e9f8ff"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#edfbff"/>
+    </linearGradient>
+    <path id="spark" d="M0 -17Q2 -2 13 0Q2 2 0 17Q-2 2 -13 0Q-2 -2 0 -17Z" fill="white"/>
+    <g id="puff">
+      <path fill="#91ccec" opacity=".32" d="M5 70Q0 70 0 64C0 43 19 30 40 34C54 -14 124 -10 130 37C151 30 168 42 170 55C187 53 196 61 196 66Q196 70 190 70Z"/>
+      <path fill="url(#cloud)" d="M5 64Q0 64 0 59C0 38 21 25 40 30C54 -18 124 -14 130 33C151 26 168 38 170 50C187 48 196 55 196 60Q196 64 190 64Z"/>
+    </g>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <use href="#puff" transform="translate(-52 138) scale(1.33)"/>
+  <use href="#puff" transform="translate(1490 212) scale(-1.48 1.48)"/>
+  <use href="#puff" transform="translate(123 434) scale(-.77 .77)" opacity=".78"/>
+  <use href="#puff" transform="translate(1330 522) scale(.9)" opacity=".77"/>
+  <use href="#spark" x="117" y="76"/>
+  <use href="#spark" x="201" y="349"/>
+  <use href="#spark" x="1264" y="132"/>
+  <use href="#spark" x="1369" y="423"/>
+  <use href="#spark" x="87" y="571"/>
+  <use href="#spark" x="1257" y="643"/>
+  <g fill="white" opacity=".85">
+    <circle cx="94" cy="94" r="4"/><circle cx="178" cy="365" r="4"/><circle cx="62" cy="301" r="6"/>
+    <circle cx="1352" cy="405" r="3"/><circle cx="1286" cy="111" r="5"/><circle cx="1280" cy="590" r="4"/>
+    <circle cx="111" cy="591" r="5"/><circle cx="1362" cy="710" r="4"/>
+  </g>
+  <path fill="#f6fdff" d="M0 637Q94 642 124 718Q210 690 251 762Q330 729 374 814Q425 794 471 848Q559 837 584 900H0ZM1440 624Q1340 623 1319 722Q1245 679 1180 768Q1110 750 1060 830Q1000 789 953 856Q883 846 834 900H1440Z"/>
+  <path fill="#e2f5ff" d="M0 700Q88 682 131 789Q207 763 263 820Q343 798 379 881Q455 854 500 900H0ZM1440 695Q1361 677 1316 773Q1232 754 1193 842Q1143 821 1070 872Q1003 849 962 900H1440Z"/>
+  <path fill="white" d="M0 756Q81 745 101 841Q165 804 223 871Q292 851 332 900H0ZM1440 763Q1374 753 1347 820Q1273 795 1234 879Q1170 853 1124 900H1440Z"/>
+</svg>

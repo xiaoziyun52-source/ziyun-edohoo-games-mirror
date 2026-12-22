@@ -1,0 +1,302 @@
+{
+  "cues": {
+    "buzzer": {
+      "recording": 510932,
+      "start": 0.14,
+      "end": 1.495,
+      "loopCrossfade": 0
+    },
+    "close": {
+      "recording": 141592,
+      "start": 81.03,
+      "end": 83.32,
+      "loopCrossfade": 0
+    },
+    "open": {
+      "recording": 141592,
+      "start": 159.08,
+      "end": 160.89,
+      "loopCrossfade": 0
+    },
+    "release": {
+      "recording": 141592,
+      "start": 49.21,
+      "end": 50.455,
+      "loopCrossfade": 0
+    },
+    "gates-open": {
+      "recording": 141592,
+      "start": 66.2,
+      "end": 67.93,
+      "loopCrossfade": 0
+    },
+    "gates-shut": {
+      "recording": 141591,
+      "start": 47.19,
+      "end": 49.65,
+      "loopCrossfade": 0
+    },
+    "catch": {
+      "recording": 510932,
+      "start": 5.325,
+      "end": 6.119,
+      "loopCrossfade": 0
+    },
+    "idle": {
+      "recording": 141591,
+      "start": 83.85,
+      "end": 90.57,
+      "loopCrossfade": 1.16
+    },
+    "platform": {
+      "recording": 733663,
+      "start": 37.6,
+      "end": 79.42,
+      "loopCrossfade": 3.75
+    },
+    "stairs": {
+      "recording": 846249,
+      "start": 2.01,
+      "end": 14.11,
+      "loopCrossfade": 0.96
+    },
+    "bank": {
+      "recording": 758858,
+      "start": 11.84,
+      "end": 33.46,
+      "loopCrossfade": 1.85
+    },
+    "promenade": {
+      "recording": 139980,
+      "start": 19.24,
+      "end": 49.67,
+      "loopCrossfade": 2.51
+    },
+    "street": {
+      "recording": 527749,
+      "start": 37.42,
+      "end": 65.76,
+      "loopCrossfade": 2.21
+    },
+    "quiet": {
+      "recording": 516481,
+      "start": 239.92,
+      "end": 262.37,
+      "loopCrossfade": 2.69
+    },
+    "classic-close": {
+      "recording": 139102,
+      "start": 4.632,
+      "end": 6.41,
+      "loopCrossfade": 0
+    },
+    "classic-open": {
+      "recording": 139102,
+      "start": 60.413,
+      "end": 62.514,
+      "loopCrossfade": 0
+    },
+    "classic-start": {
+      "recording": 139102,
+      "start": 9.352,
+      "end": 22.573,
+      "loopCrossfade": 0
+    },
+    "classic": {
+      "recording": 139102,
+      "start": 28.743,
+      "end": 41.47,
+      "loopCrossfade": 2.109
+    },
+    "classic-brake": {
+      "recording": 139102,
+      "start": 51.745,
+      "end": 58.911,
+      "loopCrossfade": 0
+    },
+    "tyre": {
+      "recording": 141591,
+      "start": 114.28,
+      "end": 132.31,
+      "loopCrossfade": 2.53
+    },
+    "steel": {
+      "recording": 139058,
+      "start": 216.4,
+      "end": 234.79,
+      "loopCrossfade": 2.84
+    },
+    "wheel-song": {
+      "recording": 700035,
+      "start": 0.053,
+      "end": 9.407,
+      "loopCrossfade": 1.573
+    },
+    "wheel-rim": {
+      "recording": 700035,
+      "start": 5.396,
+      "end": 14.75,
+      "loopCrossfade": 1.297
+    },
+    "rail-rub": {
+      "recording": 700035,
+      "start": 0.271,
+      "end": 13.689,
+      "loopCrossfade": 1.835
+    },
+    "guide-tyre": {
+      "recording": 141591,
+      "start": 115.13,
+      "end": 128.49,
+      "loopCrossfade": 2.306
+    },
+    "motor": {
+      "recording": 141591,
+      "start": 100.08,
+      "end": 111.36,
+      "loopCrossfade": 0
+    },
+    "runup": {
+      "recording": 139058,
+      "start": 179.27,
+      "end": 191.47,
+      "loopCrossfade": 0
+    },
+    "pass": {
+      "recording": 656616,
+      "start": 45.44,
+      "end": 57.67,
+      "loopCrossfade": 0
+    },
+    "brake": {
+      "recording": 141592,
+      "start": 152.87,
+      "end": 157.32,
+      "loopCrossfade": 0
+    },
+    "step0": {
+      "recording": 814365,
+      "start": 0.155,
+      "end": 0.472,
+      "loopCrossfade": 0
+    },
+    "step1": {
+      "recording": 814365,
+      "start": 0.845,
+      "end": 1.161,
+      "loopCrossfade": 0
+    },
+    "step2": {
+      "recording": 814365,
+      "start": 5.722,
+      "end": 6.062,
+      "loopCrossfade": 0
+    },
+    "step3": {
+      "recording": 814365,
+      "start": 11.439,
+      "end": 11.782,
+      "loopCrossfade": 0
+    }
+  },
+  "sources": [
+    {
+      "id": 700035,
+      "author": "JotrainG",
+      "title": "Freesound - Train Wheels Ringing Around Bend.wav by JotrainG",
+      "source": "https://freesound.org/people/JotrainG/sounds/700035/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 510932,
+      "author": "wlabarron",
+      "title": "Freesound - Paris Metro doors closing by wlabarron",
+      "source": "https://freesound.org/people/wlabarron/sounds/510932/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 141592,
+      "author": "Mxsmanic",
+      "title": "Freesound - Paris Métro Line 14 ride between two stations (II) by Mxsmanic",
+      "source": "https://freesound.org/people/Mxsmanic/sounds/141592/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 141591,
+      "author": "Mxsmanic",
+      "title": "Freesound - Paris Métro Line 14 ride between two stations (I) by Mxsmanic",
+      "source": "https://freesound.org/people/Mxsmanic/sounds/141591/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 139058,
+      "author": "Mxsmanic",
+      "title": "Freesound - Trip on Métro Line 9 in Paris, France by Mxsmanic",
+      "source": "https://freesound.org/people/Mxsmanic/sounds/139058/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 656616,
+      "author": "ValentinPetiteau",
+      "title": "Freesound - Passing metro - Paris - platform.wav by ValentinPetiteau",
+      "source": "https://freesound.org/people/ValentinPetiteau/sounds/656616/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 733663,
+      "author": "Salomé_Lubczanski",
+      "title": "Freesound - Ambient - Subway plattform Paris Ligne 7 quiet by Salomé_Lubczanski",
+      "source": "https://freesound.org/people/Salom%C3%A9_Lubczanski/sounds/733663/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 814365,
+      "author": "Sadiquecat",
+      "title": "Freesound - Rubbery shoes MKE600 by Sadiquecat",
+      "source": "https://freesound.org/people/Sadiquecat/sounds/814365/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 846249,
+      "author": "erosax",
+      "title": "Freesound - Electric escalator / Escaleras eléctricas by erosax",
+      "source": "https://freesound.org/people/erosax/sounds/846249/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 516481,
+      "author": "davidmenke",
+      "title": "Freesound - Paris Covid19 METRO SUBWAY Station empty by davidmenke",
+      "source": "https://freesound.org/people/davidmenke/sounds/516481/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 139102,
+      "author": "Mxsmanic",
+      "title": "Freesound - Ride between two stations on Paris Métro Line 10 by Mxsmanic",
+      "source": "https://freesound.org/people/Mxsmanic/sounds/139102/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 527749,
+      "author": "bruno.auzet",
+      "title": "Freesound - Rue Rivoli Paris.wav by bruno.auzet",
+      "source": "https://freesound.org/people/bruno.auzet/sounds/527749/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 758858,
+      "author": "Alex_hears_things",
+      "title": "Freesound - Small Boat Wake on River lapping under Wooden Boardwalk by Alex_hears_things",
+      "source": "https://freesound.org/people/Alex_hears_things/sounds/758858/",
+      "license": "CC0 1.0"
+    },
+    {
+      "id": 139980,
+      "author": "Mxsmanic",
+      "title": "Freesound - Passing crowd in Latin Quarter of Paris by Mxsmanic",
+      "source": "https://freesound.org/people/Mxsmanic/sounds/139980/",
+      "license": "CC0 1.0"
+    }
+  ]
+}

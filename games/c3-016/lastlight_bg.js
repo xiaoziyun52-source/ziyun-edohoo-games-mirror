@@ -1,0 +1,3 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"><title>Last Light | Manhattan</title><style>*{box-sizing:border-box;touch-action:none}body{margin:0;background:#111418;color:#dcc58b;overflow:hidden;font:bold 13px system-ui;letter-spacing:.2em}canvas{width:100vw;height:100dvh;display:block;outline:0}#status{position:fixed;inset:0;display:grid;place-content:center;pointer-events:none}</style></head>
+<body><canvas id="game" tabindex="0"></canvas><div id="status">LAST LIGHT / LOADING</div><script type="module">import start from "./lastlight.js";start().catch(e=>{document.getElementById('status').textContent=String(e);console.error(e)})</script></body></html>

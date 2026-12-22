@@ -1,0 +1,9 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sungold" x2=".25" y2="1"><stop stop-color="#fff6a6"/><stop offset=".38" stop-color="#ec9e32"/><stop offset=".8" stop-color="#865127"/><stop offset="1" stop-color="#ffd565"/></linearGradient><radialGradient id="dawn"><stop stop-color="#ffd778"/><stop offset=".8" stop-color="#733822"/><stop offset="1" stop-color="#2d1a33"/></radialGradient></defs>
+ <rect width="64" height="64" fill="url(#dawn)"/>
+ <path fill="#fff2ca" d="M24 19L21 5L34 14L44 2L43 17L58 27L49 26L63 45L49 38L59 64L19 64L34 35L14 48L6 46L4 37Z"/>
+ <path fill="#8fa3c9" d="M5 44L12 40L33 28L39 25L39 38L27 58L50 52L53 65L16 64L35 32L15 49Z"/>
+ <path fill="url(#sungold)" stroke="#ffde85" d="M7 34L18 14L23 2L29 16L47 15L37 21L32 33L24 33L20 25L10 37ZM32 25L60 6L51 20L41 24L59 17L49 27L34 31Z"/>
+ <path fill="#253865" d="M17 25L31 21L27 28L21 30ZM19 51L35 54L57 39L60 53L47 64L28 60Z"/>
+ <path fill="#fff" d="M6 36L11 39L7 43ZM22 24L30 22L25 26Z"/>
+ <path fill="none" stroke="#ad6e31" stroke-width="2" d="M8 33L18 46L40 31"/>
+ <path fill="#51fdff" stroke="#fffbaa" stroke-width="2" d="M35 20L41 24L36 31L31 26ZM44 43L52 48L46 59L39 52Z"/></svg>

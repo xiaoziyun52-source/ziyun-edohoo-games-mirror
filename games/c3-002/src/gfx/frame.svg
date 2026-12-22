@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- A six-pixel corner. Only the straight edges stretch. The face takes its color from CSS. -->
+  <path fill="#2a1f3d" fill-rule="evenodd" d="M2 0H14V1H15V2H16V14H15V15H14V16H2V15H1V14H0V2H1V1H2Z M2 1H14V2H15V13H14V14H2V13H1V2H2Z"/>
+  <path fill="#fff" opacity=".45" d="M2 1H14V2H2V12H1V2H2Z"/>
+  <path fill="#fff" opacity=".65" d="M2 2H4V3H2Z"/>
+  <path fill="#491e43" opacity=".24" d="M14 2H15V13H14V14H2V13H1V12H14Z"/>
+  <path fill="#582948" opacity=".48" d="M2 14H14V15H2Z"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "name": "Afterlight · Piscine des Ormes",
+  "short_name": "Afterlight",
+  "description": "Explore the deserted Piscine des Ormes in first person, from the sunlit pool to its forgotten rooms.",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#11110f",
+  "theme_color": "#11110f",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "/icons/afterlight-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/afterlight-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/afterlight-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Bassin n° 2", "url": "/?start=basin2"},
+    {"name": "La Nocturne", "url": "/?start=nocturne"},
+    {"name": "Le Pavillon", "url": "/?start=maison"}
+  ]
+}

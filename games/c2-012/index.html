@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#25231f" />
+    <title>Stillwater</title>
+    <meta
+      name="description"
+      content="Plant the Water Garden, settle a school of Japanese medaka and follow a family of guppies from the nursery to your aquarium in Stillwater v0.14."
+    />
+    <meta property="og:title" content="Stillwater · Water Garden" />
+    <meta
+      property="og:description"
+      content="Plant a second aquarium, bring six Japanese medaka home together and raise a new generation of guppies. Play Stillwater v0.14 in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stillwater" />
+    <meta property="og:image" content="assets/water-garden-v014.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A golden-tailed guppy swims past bright green leaves in Stillwater's Water Garden." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stillwater · Water Garden" />
+    <meta name="twitter:description" content="Plant a second aquarium, bring six Japanese medaka home together and raise a new generation of guppies in Stillwater v0.14." />
+    <meta name="twitter:image" content="assets/water-garden-v014.jpg" />
+    <meta name="twitter:image:alt" content="A golden-tailed guppy swims past bright green leaves in Stillwater's Water Garden." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232a332d'/%3E%3Cpath d='M13 32c12-18 27-18 35 0-8 18-23 18-35 0zm34 0 10-12v24z' fill='%239bd3bf'/%3E%3Ccircle cx='24' cy='29' r='2' fill='%232a332d'/%3E%3C/svg%3E"
+    />
+
+
+
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="hud.css" />
+  </head>
+  <body>
+    <svg
+      class="icon-library"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <symbol id="i-front" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="1.5" />
+        <path d="M3 9h18M8 19v-3m8 3v-3" />
+      </symbol>
+      <symbol id="i-orbit" viewBox="0 0 24 24">
+        <ellipse
+          cx="12"
+          cy="12"
+          rx="10"
+          ry="4.5"
+          transform="rotate(-30 12 12)"
+        />
+        <circle cx="12" cy="12" r="3" />
+        <path d="m18 3 3 1-1 3" />
+      </symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24">
+        <path d="M4 10a8 8 0 1 1 1 7M4 4v6h6" />
+      </symbol>
+      <symbol id="i-fish" viewBox="0 0 24 24">
+        <path d="M3 12c4.8-7.4 11-7.4 15 0-4 7.4-10.2 7.4-15 0Z" />
+        <path d="m17.8 12 4.2-5v10l-4.2-5Z" />
+        <circle cx="7.4" cy="11.3" r=".7" fill="currentColor" stroke="none" />
+        <path d="m10 6 3-3 2.5 4M10 18l3 3 2.5-4" />
+      </symbol>
+      <symbol id="i-feed" viewBox="0 0 24 24">
+        <path d="m7 4 10 1-1.5 11-9-1L7 4Zm-.2 3 9.8 1M10 10l3 .3m-4-8 7 .7" />
+        <circle cx="6" cy="19" r=".7" />
+        <circle cx="11" cy="21" r=".7" />
+        <circle cx="16" cy="19" r=".7" />
+      </symbol>
+      <symbol id="i-plant" viewBox="0 0 24 24">
+        <path
+          d="M12 22V10M12 16c-6 0-8-4-8-8 6 0 8 4 8 8ZM12 12c0-5 3-9 8-9 0 6-3 9-8 9ZM8 22h8"
+        />
+      </symbol>
+      <symbol id="i-water" viewBox="0 0 24 24">
+        <path
+          d="M18.5 13.5a6.5 6.5 0 1 1-13 0C5.5 9 12 2 12 2s6.5 7 6.5 11.5ZM9 14.5a3 3 0 0 0 3 3"
+        />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path
+          d="M12 5C9 2.7 5.5 3 2 4v15c3.5-1 7-1.3 10 1 3-2.3 6.5-2 10-1V4c-3.5-1-7-1.3-10 1Zm0 0v15M5.5 7.5l3 .2M5.5 11l3 .2M15.5 7.7l3-.2M15.5 11.2l3-.2"
+        />
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24">
+        <path
+          d="M4 6h4l1.5-3h5L16 6h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"
+        />
+        <circle cx="12" cy="13" r="4" />
+        <path d="M18 9h.1" />
+      </symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24">
+        <path
+          d="m10 2-.6 3-2 .9-2.7-1-2 3.4L5 10v3l-2.3 1.7 2 3.4 2.7-1 2 .9.6 3h4l.6-3 2-.9 2.7 1 2-3.4L19 13v-3l2.3-1.7-2-3.4-2.7 1-2-.9-.6-3Z"
+        />
+        <circle cx="12" cy="11.5" r="3" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path
+          d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"
+        />
+      </symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24">
+        <path
+          d="m11 4-6 5H2v6h3l6 5V4ZM15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"
+        />
+      </symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24">
+        <path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M6 18 18 6" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8 5l11 7-11 7z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24">
+        <path d="M8 5v14M16 5v14" stroke-width="3" />
+      </symbol>
+      <symbol id="i-pearl" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="7.5" />
+        <path d="M8.5 10A4 4 0 0 1 12 7.5" />
+      </symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24">
+        <path d="M5 19C-1 7 12 2 21 3c0 10-5 19-16 16ZM5 19 16 8" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-6-6 6 6-6 6" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6" />
+      </symbol>
+    </svg>
+    <main id="aquarium" aria-label="Your living aquarium">
+      <canvas
+        id="scene"
+        tabindex="0"
+        aria-label="Your living 3D aquarium. Drag to orbit. Scroll or pinch to zoom. Tap to select a fish; Inspect follows it. Select Feed, then tap the water to feed your fish."
+      ></canvas>
+    </main>
+    <div id="loading" aria-live="polite">
+      <div class="loading-mark">
+        <svg class="icon" aria-hidden="true"><use href="#i-fish" /></svg>
+      </div>
+      <div class="loading-title">Stillwater</div>
+      <p>Settling the sand. Making room for new life.</p>
+      <span class="loading-edition">WATER GARDEN · v0.14</span>
+      <div class="loading-line"><span></span></div>
+    </div>
+    <div class="hud">
+      <header id="topbar">
+        <div class="brand" aria-label="Stillwater"><h1>Stillwater<span class="brand-dot">.</span></h1><button id="observe-open" type="button" title="Immersive camera (6)"><svg class="icon" aria-hidden="true"><use href="#i-camera" /></svg> Watch</button></div>
+        <nav id="area-controls" aria-label="Choose aquarium area">
+        <button id="area-display" type="button" aria-pressed="true">
+          <svg class="icon" aria-hidden="true"><use href="#i-fish" /></svg
+          ><span>Aquarium</span></button
+        ><button id="area-garden" type="button" aria-pressed="false" aria-label="Water Garden">
+          <svg class="icon" aria-hidden="true"><use href="#i-plant" /></svg>
+          <span><span class="garden-full-name">Water </span>Garden</span></button
+        ><button id="area-nursery" type="button" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-leaf" /></svg
+          ><span>Nursery</span>
+        </button>
+      </nav>
+        <div class="hud-status">
+          <button class="condition-strip" type="button" aria-label="Water conditions. Open care" title="Open care">
+            <svg class="icon" aria-hidden="true"><use href="#i-water" /></svg>
+            <span id="care-primary">Care settled</span>
+            <span class="sr-only" aria-hidden="true"><span id="clarity"></span><span id="oxygen"></span><span id="temperature"></span><span id="comfort"></span></span>
+          </button>
+          <button id="market-button" type="button" class="resource pearl-resource" aria-label="Open the keeper’s shelf and coin economy" title="Buy food, supplies and breeding stock">
+            <svg class="icon" aria-hidden="true"><use href="#i-pearl" /></svg><span class="sr-only">Coins</span><strong id="pearls">—</strong><span id="pearl-gain" aria-live="polite"></span>
+          </button>
+        </div><span id="stock" hidden></span>
+      </header>
+
+
+      <nav id="nursery-tabs" aria-label="Nursery tanks" hidden>
+        <button type="button" data-nursery="0" aria-pressed="true">
+          <span class="nursery-tab-name">Little beginnings</span
+          ><span class="nursery-tab-state">Ready for a pair</span></button
+        ><button type="button" data-nursery="1" aria-pressed="false">
+          <span class="nursery-tab-name">The second nursery</span
+          ><span class="nursery-tab-state">Unlock · 180 coins</span></button
+        ><button
+          id="nursery-overview"
+          type="button"
+          aria-label="View the whole nursery"
+          title="Nursery overview"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-front" /></svg
+          ><span>Overview</span>
+        </button>
+      </nav>
+      <section id="intro" aria-label="Welcome to Stillwater">
+        <button
+          id="intro-close"
+          class="icon-button subtle-close"
+          aria-label="Dismiss welcome"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="#i-close" />
+          </svg></button
+        ><span class="eyebrow">A WORLD THAT GROWS</span>
+        <h2>A little world,<br /><em>all your own.</em></h2>
+        <p>
+          <span id="intro-description">Move a plant for free and watch a guppy explore. Or choose Feed and tap the water.</span>
+        </p>
+        <button id="intro-feed" class="primary">
+          Feed your fish
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+        </button>
+        <button id="intro-cove" class="secondary"><svg class="icon" aria-hidden="true"><use href="#i-plant" /></svg><span>Plant a cove</span></button>
+        <button id="intro-free" class="text-action">Explore freely · skip guide</button>
+        <div class="autosave">
+          <span></span> Your aquarium saves automatically
+        </div>
+      </section>
+
+      <div id="focus-controls" hidden>
+        <span id="focus-name"></span
+        ><button id="focus-macro" class="primary">Macro</button><button id="focus-exit" class="secondary">Back to aquarium</button>
+      </div>
+      <div id="mode-controls" hidden>
+        <button id="mode-confirm" class="primary" hidden>Place here</button
+        ><button id="mode-cancel" class="secondary">Cancel</button>
+      </div>
+
+      <button id="family-guide-hint" class="family-guide-hint" type="button" aria-label="Open the optional First Family guide" hidden></button>
+      <div id="status-hint" aria-live="polite">
+        A little care. A little wonder.
+      </div>
+      <section id="pause-strip" aria-label="Aquarium paused" hidden>
+        <div class="pause-copy">
+          <strong>Paused</strong><span>Your aquarium is resting.</span>
+        </div>
+        <button id="resume-button" type="button" class="primary">
+          <svg class="icon" aria-hidden="true"><use href="#i-play" /></svg>
+          Resume <kbd>Space</kbd>
+        </button>
+      </section>
+      <button id="garden-start" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-fish" /></svg> Welcome fish <span aria-hidden="true">→</span></button>
+      <div class="bottom-bar">
+        <nav class="tool-dock" aria-label="Aquarium tools">
+          <button class="dock-button" data-tool="feed" title="Feed (1 / F)"><svg class="icon" aria-hidden="true"><use href="#i-feed" /></svg><span>Feed</span></button>
+          <button id="residents-button" class="dock-button" data-tool="residents" title="Residents (2 / R)"><svg class="icon" aria-hidden="true"><use href="#i-fish" /></svg><span>Residents</span></button>
+          <button class="dock-button dock-decor" data-tool="decor" title="Decor (3 / D)"><svg class="icon" aria-hidden="true"><use href="#i-plant" /></svg><span>Decor</span></button>
+          <button class="dock-button" data-tool="water" title="Care (4 / W)"><svg class="icon" aria-hidden="true"><use href="#i-water" /></svg><span>Care</span></button>
+          <button class="dock-button" data-tool="journal" title="Journal (5 / J)"><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg><span>Journal</span></button>
+        </nav>
+        <details id="view-menu">
+            <summary title="More tools and view controls" aria-label="More tools and view controls" aria-controls="more-content">
+              <svg class="icon" aria-hidden="true"><use href="#i-settings" /></svg><span>More</span>
+            </summary>
+
+          </details>
+      </div>
+      <div id="more-content" class="view-popover" role="region" hidden aria-label="More tools and view controls"><div class="more-scroll">
+              <h2 class="more-title">Make yourself at home</h2>
+              <div class="more-tools">
+                <button class="secondary" data-tool="fish"><svg class="icon" aria-hidden="true"><use href="#i-fish" /></svg><span>Add fish</span></button>
+                <button class="secondary more-decor" data-tool="decor"><svg class="icon" aria-hidden="true"><use href="#i-plant" /></svg><span>Decor</span></button>
+                <button class="secondary" data-tool="photo"><svg class="icon" aria-hidden="true"><use href="#i-camera" /></svg><span>Watch &amp; photo</span></button>
+                <button id="view-settings" class="secondary" data-tool="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings" /></svg><span>Settings</span></button>
+              </div>
+              <aside class="quick-tools" aria-label="Aquarium controls">
+                <button id="pause-button" class="secondary" aria-label="Pause aquarium" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg><span id="pause-label">Pause</span></button>
+                <button id="light-button" class="secondary" aria-label="Change aquarium lighting" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sun" /></svg><span>Lighting</span></button>
+                <button id="sound-button" class="secondary" aria-label="Enable ambient sound" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sound" /></svg><span>Sound</span></button>
+              </aside>
+              <section id="camera-tools" aria-label="Camera controls">
+              <div class="camera-heading">
+                <span class="camera-status-dot" aria-hidden="true"></span
+                ><span id="quality-label">3D aquarium</span
+                ><span class="camera-version">v0.14</span>
+              </div>
+              <div class="camera-buttons">
+                <button
+                  type="button"
+                  data-camera="front"
+                  aria-label="View aquarium from the front"
+                  title="Front view"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-front" /></svg
+                  ><span>Front</span></button
+                ><button
+                  type="button"
+                  data-camera="orbit"
+                  aria-label="Orbit view"
+                  title="Orbit view"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-orbit" /></svg
+                  ><span>Orbit</span></button
+                ><button data-camera="overhead" type="button" aria-label="Overhead view of Water Garden" title="Overhead view"><svg class="icon" aria-hidden="true"><use href="#i-front" /></svg><span>Above</span></button
+                ><button
+                  type="button"
+                  data-camera="reset"
+                  aria-label="Reset camera"
+                  title="Reset camera"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#i-reset" /></svg
+                  ><span>Reset</span>
+                </button>
+              </div>
+              <p class="camera-hint">
+                <span class="desktop-camera-hint"
+                  >Drag to orbit · Scroll to zoom</span
+                ><span class="touch-camera-hint"
+                  >Drag to orbit · Pinch to zoom</span
+                >
+              </p>
+            </section><button
+        id="save-status"
+        class="save-status"
+        data-state="saved"
+        title="Open Settings to export your aquarium"
+      >
+        Saved locally
+      </button>
+            </div></div>
+      <aside id="panel" aria-labelledby="panel-title" hidden>
+        <header class="panel-header">
+          <div>
+            <span id="panel-eyebrow" class="eyebrow"
+              >GROW YOUR LITTLE WORLD</span
+            >
+            <h2 id="panel-title">The fish room</h2>
+          </div>
+          <button id="panel-expand" class="icon-button" type="button" aria-label="Expand sheet" aria-expanded="false" aria-controls="panel-body"><span aria-hidden="true">↕</span></button><button id="panel-close" class="icon-button" aria-label="Close panel">
+            <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
+        </header>
+        <div id="panel-body" class="panel-body"></div>
+      </aside>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <section id="observation" aria-label="Observation camera" hidden>
+      <div class="lens-header">
+        <button id="photo-exit" title="Return to the studio (Esc)" aria-label="Back to studio" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg> Studio
+        </button>
+        <div class="lens-identity">
+          <button id="watch-next" title="Follow the next fish" aria-label="Next resident">
+            <span><strong id="watch-subject"></strong><small id="watch-behavior"></small></span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+          </button>
+          <button id="watch-pause" aria-label="Pause aquarium">
+            <svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg>
+          </button>
+        </div>
+      </div>
+      <button id="watch-care" type="button" hidden></button>
+      <div class="lens-footer">
+        <div class="lenses" role="group" aria-label="Choose a lens">
+          <button type="button" data-lens="immersive">Immersive</button>
+          <button type="button" data-lens="follow">Follow</button>
+          <button type="button" data-lens="macro">Macro</button>
+          <button type="button" id="study-lens" hidden></button>
+        </div>
+        <button id="photo-capture" title="Capture this moment (P)" aria-label="Capture this moment" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-camera" /></svg><span>Photo</span>
+        </button>
+      </div>
+    </section>
+    <section
+      id="graphics-recovery"
+      role="alertdialog"
+      aria-labelledby="graphics-title"
+      hidden
+    >
+      <h2 id="graphics-title">A moment to recover</h2>
+      <p id="graphics-message"></p>
+      <p>
+        Your aquarium is paused. Export a backup or reload to restore the view.
+      </p>
+      <div class="controls">
+        <button id="graphics-export" class="secondary">Export backup</button
+        ><button id="graphics-reload" class="primary">Reload aquarium</button>
+      </div>
+    </section>
+    <noscript
+      ><div class="noscript">
+        Please enable JavaScript to bring your aquarium to life.
+      </div></noscript
+    >
+    <script type="module" src="client.js"></script>
+  </body>
+</html>

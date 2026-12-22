@@ -1,0 +1,27 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no"><title>Wreckline — Downtown Destruction</title>
+<link rel="preload" as="image" crossorigin="anonymous" href="asphalt.webp">
+<link rel="preload" as="image" crossorigin="anonymous" href="walls.webp">
+<link rel="preload" as="image" crossorigin="anonymous" href="tree.webp">
+<link rel="preload" as="image" crossorigin="anonymous" href="city.webp">
+<link rel="preload" as="image" crossorigin="anonymous" href="taxi.webp">
+<link rel=stylesheet href=style.css>
+<body>
+<div id=world></div>
+<div id=hud hidden>
+<div id=objective></div><div id=dot></div><div id=marker>◆</div><div id=notice></div>
+<div id=bar></div><div id=touch></div>
+</div>
+<div id=menu>
+<div id=home>
+<h1 aria-label="Wreckline">WRECK<span>LINE</span></h1>
+<div class=tag><i></i>DOWNTOWN DESTRUCTION</div>
+<nav>
+<button class=primary id=play data-icon=cube>Free play</button>
+<button id=stunts data-icon=flag>Stunts <small id=score></small></button>
+<button id=controls data-icon=keyboard>Controls</button>
+</nav></div>
+<section id=missions hidden><div class=row><button class=back data-icon=back>Back</button><small id=count></small></div><h2>STUNTS</h2><div id=list></div><p id=brief></p><button class=primary id=start data-icon=flag>Start stunt</button></section>
+</div>
+<div id=tools><button id=sound title="Toggle sound"></button><button id=full title="Fullscreen" data-icon=full></button></div>
+<div id=shade hidden><section><h2 id=heading></h2><div id=guide></div><div id=choices></div></section></div>
+<script type=module src=ui.js></script></body></html>

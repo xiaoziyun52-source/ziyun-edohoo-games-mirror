@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Astra Boy · Sky Circuit</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<canvas id="world" aria-label="Third-person flying course. Move with WASD. Press Space twice to fly, aim up or down to change altitude, and press Space in flight to barrel roll."></canvas>
+<div id="loading"><b>SKY CIRCUIT</b><span id="loadtext">Getting ready for takeoff…</span></div>
+<div id="hud" hidden>
+  <div class="status">
+    <div class="crest"><i></i></div>
+    <div class="mission">
+      <div class="title">SKY CIRCUIT</div>
+      <div class="score"><span id="count">0</span><span class="total">/ 8</span><div id="segments"></div></div>
+    </div>
+  </div>
+  <div id="buttons">
+    <div id="meter" aria-live="off">
+      <span class="rate"><span id="fps">–</span> FPS</span>
+      <span id="tier"></span>
+    </div>
+    <button id="sound" title="Toggle audio (M)" aria-label="Toggle audio"><span class="speaker"></span></button>
+    <button id="pause" title="Pause (P)" aria-label="Pause"><span class="bars"></span></button>
+  </div>
+  <div id="guide" hidden><span></span><b></b></div>
+  <div id="toast" hidden role="status"></div>
+  <div id="keys"></div>
+  <div id="touch">
+    <div id="stick"><div></div></div>
+    <button id="fold" hidden>Fold</button>
+    <button id="jump">Jump</button>
+  </div>
+</div>
+<div id="veil" hidden>
+  <section>
+    <div class="brow">ASTRA BOY</div>
+    <h1 id="heading">Flight paused</h1>
+    <div id="help">
+      <p>Fly through the eight glowing gates in order.</p>
+      <dl>
+        <dt>Move</dt><dd>W A S D</dd>
+        <dt>Walk slowly</dt><dd>Hold C</dd>
+        <dt>Look around</dt><dd>Mouse, arrows or drag</dd>
+        <dt>Lock / release mouse</dt><dd>Click / Esc</dd>
+        <dt>Pause / mute</dt><dd>P / M</dd>
+        <dt>Jump / deploy wings</dt><dd>Space / twice</dd>
+        <dt>Climb / dive</dt><dd>Aim up / down</dd>
+        <dt>Barrel roll</dt><dd>Space in flight</dd>
+        <dt>Fold wings</dt><dd>F</dd>
+        <dt>Return to pad</dt><dd>R</dd>
+      </dl>
+    </div>
+    <p id="message" hidden></p>
+    <label class="graphics" for="quality">Graphics
+      <select id="quality">
+        <option value="auto">Auto</option>
+        <option value="high" selected>High</option>
+        <option value="balanced">Balanced</option>
+        <option value="low">Performance</option>
+      </select>
+    </label>
+    <label class="graphics fps-setting" for="showFPS">Show FPS
+      <input id="showFPS" type="checkbox" role="switch" aria-controls="meter" checked>
+    </label>
+    <button id="resume">Resume</button>
+    <button id="restart">Restart circuit</button>
+  </section>
+</div>
+<script src="sky.js"></script></body></html>
